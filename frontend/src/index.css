@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mv-navy: #0B2545;
+  --mv-teal: #13A89E;
+  --mv-bg: #F6F8FB;
+}
+
+body {
+  font-family: 'Noto Sans Tamil', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #F6F8FB;
+  color: #0B2545;
+}
+
+.leaflet-container {
+  font-family: 'Noto Sans Tamil', 'Inter', system-ui, sans-serif;
+  z-index: 10;
+}

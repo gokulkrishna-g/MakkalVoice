@@ -1,0 +1,45 @@
+{
+  "is_synthetic": true,
+  "note": "SYNTHETIC DEMO ACCOUNTS ONLY",
+  "public_sample_phones": [
+    "+919842200001",
+    "+919842200002",
+    "+919842200003",
+    "+919842200004",
+    "+919842200005"
+  ],
+  "workers": [
+    {
+      "worker_code": "WRK-RDS-01",
+      "dept": "CCMC_ROADS"
+    },
+    {
+      "worker_code": "WRK-SWD-01",
+      "dept": "CCMC_SWD"
+    },
+    {
+      "worker_code": "WRK-WTR-01",
+      "dept": "CCMC_WATER"
+    },
+    {
+      "worker_code": "WRK-SWM-01",
+      "dept": "CCMC_SWM"
+    },
+    {
+      "worker_code": "WRK-ELC-01",
+      "dept": "CCMC_ELEC"
+    },
+    {
+      "worker_code": "WRK-HWY-01",
+      "dept": "TN_HIGHWAYS"
+    },
+    {
+      "worker_code": "WRK-WRD-01",
+      "dept": "TN_WRD"
+    }
+  ],
+  "admins": [
+    "admin@makkalvoice.ccmc.gov.in",
+    "audit@makkalvoice.ccmc.gov.in"
+  ]
+}

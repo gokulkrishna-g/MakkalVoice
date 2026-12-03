@@ -1,0 +1,135 @@
+{
+  "total_rows": 960000,
+  "categories": [
+    {
+      "complaint_category": "Pothole / Road Damage",
+      "total_records": 172475,
+      "avg_resolution_days": 15.45,
+      "avg_estimated_cost_inr": 17912.32,
+      "ping_pong_gt2_pct": 13.09,
+      "monsoon_share_pct": 33.51,
+      "citizen_satisfaction_pct": 76.4,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Water Supply Disruption",
+      "total_records": 153875,
+      "avg_resolution_days": 9.29,
+      "avg_estimated_cost_inr": 9571.99,
+      "ping_pong_gt2_pct": 13.0,
+      "monsoon_share_pct": 33.3,
+      "citizen_satisfaction_pct": 77.85,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Solid Waste / Garbage",
+      "total_records": 134953,
+      "avg_resolution_days": 7.75,
+      "avg_estimated_cost_inr": 3587.01,
+      "ping_pong_gt2_pct": 13.11,
+      "monsoon_share_pct": 33.49,
+      "citizen_satisfaction_pct": 78.28,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Drainage Overflow / Flooding",
+      "total_records": 105867,
+      "avg_resolution_days": 12.38,
+      "avg_estimated_cost_inr": 29900.03,
+      "ping_pong_gt2_pct": 12.93,
+      "monsoon_share_pct": 33.5,
+      "citizen_satisfaction_pct": 77.12,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Street Light Failure",
+      "total_records": 86380,
+      "avg_resolution_days": 10.78,
+      "avg_estimated_cost_inr": 5977.61,
+      "ping_pong_gt2_pct": 13.07,
+      "monsoon_share_pct": 33.41,
+      "citizen_satisfaction_pct": 77.31,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Illegal Construction",
+      "total_records": 66867,
+      "avg_resolution_days": 36.89,
+      "avg_estimated_cost_inr": 2393.55,
+      "ping_pong_gt2_pct": 12.72,
+      "monsoon_share_pct": 33.32,
+      "citizen_satisfaction_pct": 71.31,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Encroachment",
+      "total_records": 57630,
+      "avg_resolution_days": 26.2,
+      "avg_estimated_cost_inr": 2999.94,
+      "ping_pong_gt2_pct": 12.83,
+      "monsoon_share_pct": 33.32,
+      "citizen_satisfaction_pct": 74.32,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Tree Fallen / Dangerous Tree",
+      "total_records": 48117,
+      "avg_resolution_days": 6.32,
+      "avg_estimated_cost_inr": 7216.46,
+      "ping_pong_gt2_pct": 13.0,
+      "monsoon_share_pct": 33.19,
+      "citizen_satisfaction_pct": 78.49,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Public Toilet Condition",
+      "total_records": 38225,
+      "avg_resolution_days": 9.3,
+      "avg_estimated_cost_inr": 4789.19,
+      "ping_pong_gt2_pct": 13.14,
+      "monsoon_share_pct": 33.15,
+      "citizen_satisfaction_pct": 77.9,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Water Leakage / Pipe Burst",
+      "total_records": 38121,
+      "avg_resolution_days": 7.78,
+      "avg_estimated_cost_inr": 14334.92,
+      "ping_pong_gt2_pct": 13.22,
+      "monsoon_share_pct": 33.27,
+      "citizen_satisfaction_pct": 78.08,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Noise / Air Pollution",
+      "total_records": 28752,
+      "avg_resolution_days": 20.0,
+      "avg_estimated_cost_inr": 1809.36,
+      "ping_pong_gt2_pct": 12.99,
+      "monsoon_share_pct": 33.44,
+      "citizen_satisfaction_pct": 75.4,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Stray Animal Menace",
+      "total_records": 18962,
+      "avg_resolution_days": 12.32,
+      "avg_estimated_cost_inr": 4185.56,
+      "ping_pong_gt2_pct": 13.14,
+      "monsoon_share_pct": 33.29,
+      "citizen_satisfaction_pct": 76.94,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    },
+    {
+      "complaint_category": "Health / Epidemic",
+      "total_records": 9776,
+      "avg_resolution_days": 6.23,
+      "avg_estimated_cost_inr": 23825.77,
+      "ping_pong_gt2_pct": 12.93,
+      "monsoon_share_pct": 34.11,
+      "citizen_satisfaction_pct": 79.04,
+      "data_origin": "EXTERNAL_BENCHMARK_MUMBAI_BMC_2018_2024"
+    }
+  ]
+}

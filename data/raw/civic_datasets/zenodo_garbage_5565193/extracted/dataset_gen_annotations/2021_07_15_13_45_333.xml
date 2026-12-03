@@ -1,0 +1,10 @@
+<annotation>
+	<folder>dataset_genannotations</folder>
+	<filename>2021_07_15_13_45_333.png</filename>
+	<source>franka_gazebo_random</source>
+	<size>
+		<depth>3</depth>
+	<width>640</width><height>480</height></size>
+	<segmented>0</segmented>
+	
+<object><name>peach</name><pose3d><x_com>0.5487895613671286</x_com><y_com>-0.03440045119293032</y_com><z_com>0.20416450449898602</z_com><quat_x>0.11759298421739046</quat_x><quat_y>-0.016385190673856676</quat_y><quat_z>0.0448738533239789</quat_z><quat_w>0.9919121699411133</quat_w></pose3d></object></annotation>

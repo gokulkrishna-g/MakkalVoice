@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/datacomponents.tsx","./src/components/layout.tsx","./src/components/leafletmap.tsx","./src/i18n/i18n.ts","./src/lib/api.ts","./src/pages/adminpages.tsx","./src/pages/loginpage.tsx","./src/pages/publicpages.tsx","./src/pages/workerpages.tsx","./src/store/authstore.ts"],"version":"5.9.3"}

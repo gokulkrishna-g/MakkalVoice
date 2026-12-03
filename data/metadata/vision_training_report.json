@@ -1,0 +1,92 @@
+{
+  "trained_at_utc": "2026-12-03T19:04:14.480823+00:00",
+  "backbone": "openai/clip-vit-base-patch32",
+  "model_path": "backend/models/civic_vision_classifier.joblib",
+  "total_samples": 226,
+  "embedding_dim": 512,
+  "sources": {
+    "rdd2020_india": 80,
+    "wikimedia_pothole": 8,
+    "wikimedia_road_clean": 12,
+    "wikimedia_garbage_dump": 12,
+    "wikimedia_streetlight_issue": 12,
+    "wikimedia_streetlight_working": 12,
+    "wikimedia_drainage_flooding": 12,
+    "wikimedia_drainage_clean": 7,
+    "wikimedia_water_leak": 12,
+    "wikimedia_water_clean": 9,
+    "wikimedia_sanitation_issue": 7,
+    "wikimedia_sanitation_clean": 11,
+    "mendeley_zndzygc3p3": 32
+  },
+  "domain_counts": {
+    "Drainage Overflow / Flooding": 19,
+    "Pothole / Road Damage": 118,
+    "Public Toilet / Sanitation": 18,
+    "Solid Waste / Garbage": 26,
+    "Street Light Failure": 24,
+    "Water Supply / Pipe Leak": 21
+  },
+  "resolved_vs_issue_counts": {
+    "issue": 166,
+    "resolved": 60
+  },
+  "domain_holdout_accuracy": 0.8421,
+  "domain_holdout_macro_f1": 0.8176,
+  "domain_5fold_cv_mean": 0.8096,
+  "domain_5fold_cv_std": 0.0463,
+  "state_holdout_accuracy": 0.7544,
+  "state_holdout_macro_f1": 0.7066,
+  "state_5fold_cv_mean": 0.8363,
+  "domain_classification_report": {
+    "Drainage Overflow / Flooding": {
+      "precision": 0.5,
+      "recall": 0.8,
+      "f1-score": 0.6153846153846154,
+      "support": 5.0
+    },
+    "Pothole / Road Damage": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.9090909090909091,
+      "support": 30.0
+    },
+    "Public Toilet / Sanitation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Solid Waste / Garbage": {
+      "precision": 0.7142857142857143,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.7142857142857143,
+      "support": 7.0
+    },
+    "Street Light Failure": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "Water Supply / Pipe Leak": {
+      "precision": 0.7142857142857143,
+      "recall": 1.0,
+      "f1-score": 0.8333333333333334,
+      "support": 5.0
+    },
+    "accuracy": 0.8421052631578947,
+    "macro avg": {
+      "precision": 0.7936507936507936,
+      "recall": 0.8634920634920635,
+      "f1-score": 0.8175713175713176,
+      "support": 57.0
+    },
+    "weighted avg": {
+      "precision": 0.8784461152882205,
+      "recall": 0.8421052631578947,
+      "f1-score": 0.8511634564266142,
+      "support": 57.0
+    }
+  }
+}

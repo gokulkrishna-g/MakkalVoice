@@ -1,0 +1,543 @@
+{
+  "source": "https://commons.wikimedia.org/w/api.php",
+  "status": "DOWNLOADED",
+  "total_images": 84,
+  "counts_by_bucket": {
+    "streetlight_issue": 12,
+    "streetlight_working": 12,
+    "drainage_flooding": 12,
+    "drainage_clean": 0,
+    "water_leak": 12,
+    "water_clean": 1,
+    "garbage_dump": 12,
+    "road_clean": 12,
+    "pothole": 0,
+    "sanitation_issue": 0,
+    "sanitation_clean": 11
+  },
+  "categories": {
+    "streetlight_issue": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_01.jpg",
+        "title": "File:Apollostraat broken street light 'In behandeling bij de gemeente Rotterdam', Hillegersberg, Rotterdam (2020) 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Apollostraat_broken_street_light_%27In_behandeling_bij_de_gemeente_Rotterdam%27%2C_Hillegersberg%2C_Rotterdam_%282020%29_01.jpg/960px-Apollostraat_broken_street_light_%27In_behandeling_bij_de_gemeente_Rotterdam%27%2C_Hillegersberg%2C_Rotterdam_%282020%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_02.jpg",
+        "title": "File:Apollostraat broken street light 'In behandeling bij de gemeente Rotterdam', Hillegersberg, Rotterdam (2020) 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Apollostraat_broken_street_light_%27In_behandeling_bij_de_gemeente_Rotterdam%27%2C_Hillegersberg%2C_Rotterdam_%282020%29_02.jpg/960px-Apollostraat_broken_street_light_%27In_behandeling_bij_de_gemeente_Rotterdam%27%2C_Hillegersberg%2C_Rotterdam_%282020%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_03.jpg",
+        "title": "File:Broken Group Islands in light drizzle (5945821199).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Broken_Group_Islands_in_light_drizzle_%285945821199%29.jpg/960px-Broken_Group_Islands_in_light_drizzle_%285945821199%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_04.jpg",
+        "title": "File:Broken Street Light Stevenage (The White Way Lamppost 26) - geograph.org.uk - 8268947.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Broken_Street_Light_Stevenage_%28The_White_Way_Lamppost_26%29_-_geograph.org.uk_-_8268947.jpg/960px-Broken_Street_Light_Stevenage_%28The_White_Way_Lamppost_26%29_-_geograph.org.uk_-_8268947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_05.jpg",
+        "title": "File:Damaged public street light, Feijenoord, Rotterdam (2021) 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_01.jpg/960px-Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_06.jpg",
+        "title": "File:Damaged public street light, Feijenoord, Rotterdam (2021) 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_02.jpg/960px-Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_07.jpg",
+        "title": "File:Damaged public street light, Feijenoord, Rotterdam (2021) 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_03.jpg/960px-Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_08.jpg",
+        "title": "File:Damaged public street light, Feijenoord, Rotterdam (2021) 04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_04.jpg/960px-Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_09.jpg",
+        "title": "File:Damaged public street light, Feijenoord, Rotterdam (2021) 05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_05.jpg/960px-Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_10.jpg",
+        "title": "File:Damaged public street light, Feijenoord, Rotterdam (2021) 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_06.jpg/960px-Damaged_public_street_light%2C_Feijenoord%2C_Rotterdam_%282021%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_11.jpg",
+        "title": "File:Shattered light fixture 3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Shattered_light_fixture_3.jpg/960px-Shattered_light_fixture_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_issue/streetlight_issue_12.jpg",
+        "title": "File:The Church of John the Baptist, Broken stair light - geograph.org.uk - 5946492.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Church_of_John_the_Baptist%2C_Broken_stair_light_-_geograph.org.uk_-_5946492.jpg/960px-The_Church_of_John_the_Baptist%2C_Broken_stair_light_-_geograph.org.uk_-_5946492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "streetlight_working": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_01.jpg",
+        "title": "File:110213 LED vs Sodium vs Mercury.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/110213_LED_vs_Sodium_vs_Mercury.jpg/960px-110213_LED_vs_Sodium_vs_Mercury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_02.jpg",
+        "title": "File:2023-08-31 20 35 00 LED street light at night on utility pole 64879EW along Lochatong Road in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2023-08-31_20_35_00_LED_street_light_at_night_on_utility_pole_64879EW_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_03.jpg",
+        "title": "File:2023-08-31 20 35 10 LED street light at night on utility pole 64879EW along Lochatong Road in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2023-08-31_20_35_10_LED_street_light_at_night_on_utility_pole_64879EW_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_04.jpg",
+        "title": "File:2023-08-31 20 36 54 LED street light at night on utility pole 64879EW along Lochatong Road in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2023-08-31_20_36_54_LED_street_light_at_night_on_utility_pole_64879EW_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_05.jpg",
+        "title": "File:2025-01-13 20 45 32 LED street light along Lochatong Road in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2025-01-13_20_45_32_LED_street_light_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-2025-01-13_20_45_32_LED_street_light_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_06.jpg",
+        "title": "File:2025-01-19 17 09 02 An LED street light during a moderate snowfall just after sunset along Mountain View Road at Perry Drive in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2025-01-19_17_09_02_An_LED_street_light_during_a_moderate_snowfall_just_after_sunset_along_Mountain_View_Road_at_Perry_Drive_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_07.jpg",
+        "title": "File:2025-01-19 17 09 08 An LED street light during a moderate snowfall just after sunset along Mountain View Road at Perry Drive in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2025-01-19_17_09_08_An_LED_street_light_during_a_moderate_snowfall_just_after_sunset_along_Mountain_View_Road_at_Perry_Drive_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_08.jpg",
+        "title": "File:D\u00fclmen, Kirchspiel, ehem. Sondermunitionslager Visbeck, Fahrzeugschleuse -- 2024 -- 6395.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/D%C3%BClmen%2C_Kirchspiel%2C_ehem._Sondermunitionslager_Visbeck%2C_Fahrzeugschleuse_--_2024_--_6395.jpg/960px-D%C3%BClmen%2C_Kirchspiel%2C_ehem._Sondermunitionslager_Visbeck%2C_Fahrzeugschleuse_--_2024_--_6395.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_09.jpg",
+        "title": "File:HK TST night Salisbury Road Sogo LED light Xmas decor Jan-2013.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/HK_TST_night_Salisbury_Road_Sogo_LED_light_Xmas_decor_Jan-2013.JPG/960px-HK_TST_night_Salisbury_Road_Sogo_LED_light_Xmas_decor_Jan-2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_10.jpg",
+        "title": "File:Mingde 3rd Road exit, TR Baifu Station 20241008 T1743.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mingde_3rd_Road_exit%2C_TR_Baifu_Station_20241008_T1743.jpg/960px-Mingde_3rd_Road_exit%2C_TR_Baifu_Station_20241008_T1743.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_11.jpg",
+        "title": "File:Mingde 3rd Road exit, TR Baifu Station 20250102 T1741.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mingde_3rd_Road_exit%2C_TR_Baifu_Station_20250102_T1741.jpg/960px-Mingde_3rd_Road_exit%2C_TR_Baifu_Station_20250102_T1741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/streetlight_working/streetlight_working_12.jpg",
+        "title": "File:Sydney (AU), Darling Harbour, King Street Wharf -- 2019 -- 3187-9.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Sydney_%28AU%29%2C_Darling_Harbour%2C_King_Street_Wharf_--_2019_--_3187-9.jpg/960px-Sydney_%28AU%29%2C_Darling_Harbour%2C_King_Street_Wharf_--_2019_--_3187-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "drainage_flooding": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_01.jpg",
+        "title": "File:Cheesecake Brook, West Newton Village, Massachusetts.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Cheesecake_Brook%2C_West_Newton_Village%2C_Massachusetts.jpg/960px-Cheesecake_Brook%2C_West_Newton_Village%2C_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_02.jpg",
+        "title": "File:Environmental disaster in Levikha Village, Sverdlovsk region of Russia DJI.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Environmental_disaster_in_Levikha_Village%2C_Sverdlovsk_region_of_Russia_DJI.jpg/960px-Environmental_disaster_in_Levikha_Village%2C_Sverdlovsk_region_of_Russia_DJI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_03.jpg",
+        "title": "File:Restoring natural streams in Enschede, the Netherlands (Copernicus 2024-09-15).webp",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Restoring_natural_streams_in_Enschede%2C_the_Netherlands_%28Copernicus_2024-09-15%29.webp/960px-Restoring_natural_streams_in_Enschede%2C_the_Netherlands_%28Copernicus_2024-09-15%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Attribution"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_04.jpg",
+        "title": "File:Rural Yolo County Near Davis, California (25523361044).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Rural_Yolo_County_Near_Davis%2C_California_%2825523361044%29.jpg/960px-Rural_Yolo_County_Near_Davis%2C_California_%2825523361044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_05.jpg",
+        "title": "File:Sulfide disaster in Levikha Village.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Sulfide_disaster_in_Levikha_Village.jpg/960px-Sulfide_disaster_in_Levikha_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_06.jpg",
+        "title": "File:Watery Road of Karachi.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Watery_Road_of_Karachi.jpg/960px-Watery_Road_of_Karachi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_07.jpg",
+        "title": "File:Yolo Bypass Near Davis, California (25523367434).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Yolo_Bypass_Near_Davis%2C_California_%2825523367434%29.jpg/960px-Yolo_Bypass_Near_Davis%2C_California_%2825523367434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_08.jpg",
+        "title": "File:Yolo Bypass Near Davis, California (25525507373).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Yolo_Bypass_Near_Davis%2C_California_%2825525507373%29.jpg/960px-Yolo_Bypass_Near_Davis%2C_California_%2825525507373%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_09.jpg",
+        "title": "File:Yolo Bypass Near Davis, California (25525511033).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Yolo_Bypass_Near_Davis%2C_California_%2825525511033%29.jpg/960px-Yolo_Bypass_Near_Davis%2C_California_%2825525511033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_10.jpg",
+        "title": "File:Yolo Bypass Near Davis, California (25525513663).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Yolo_Bypass_Near_Davis%2C_California_%2825525513663%29.jpg/960px-Yolo_Bypass_Near_Davis%2C_California_%2825525513663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_11.jpg",
+        "title": "File:Yolo Bypass Near Davis, California (25855279590).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Yolo_Bypass_Near_Davis%2C_California_%2825855279590%29.jpg/960px-Yolo_Bypass_Near_Davis%2C_California_%2825855279590%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/drainage_flooding/drainage_flooding_12.jpg",
+        "title": "File:1..ALCANTARILLADO COLAPSADO.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1..ALCANTARILLADO_COLAPSADO.jpg/960px-1..ALCANTARILLADO_COLAPSADO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "drainage_clean": [],
+    "water_leak": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_01.jpg",
+        "title": "File:2024-12-25 Leaking pipe in Lisi Park.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2024-12-25_Leaking_pipe_in_Lisi_Park.jpg/960px-2024-12-25_Leaking_pipe_in_Lisi_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_02.jpg",
+        "title": "File:Blue stripe indicating leaking water pipe, Churchland Lane - geograph.org.uk - 7250485.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Blue_stripe_indicating_leaking_water_pipe%2C_Churchland_Lane_-_geograph.org.uk_-_7250485.jpg/960px-Blue_stripe_indicating_leaking_water_pipe%2C_Churchland_Lane_-_geograph.org.uk_-_7250485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_03.jpg",
+        "title": "File:Electrolysis, Boston Water Works, Dover Street at east side of Washington Street, 12-inch pipe after repairing leak caused by electrolysis, Boston, Mass., Dec. 16, 1905 - DPLA - e70a039169583350928abd98ef43feb3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Electrolysis%2C_Boston_Water_Works%2C_Dover_Street_at_east_side_of_Washington_Street%2C_12-inch_pipe_after_repairing_leak_caused_by_electrolysis%2C_Boston%2C_Mass.%2C_Dec._16%2C_1905_-_DPLA_-_e70a039169583350928abd98ef43feb3.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_04.jpg",
+        "title": "File:Electrolysis, Boston Water Works, Dover Street at east side of Washington Street, 12-inch pipe after repairing leak caused by electrolysis (compare with No. 6004), Boston, Mass., De - DPLA - 7e7e642ef67070763153cb130b413cd2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Electrolysis%2C_Boston_Water_Works%2C_Dover_Street_at_east_side_of_Washington_Street%2C_12-inch_pipe_after_repairing_leak_caused_by_electrolysis_%28compare_with_No._6004%29%2C_Boston%2C_Mass.%2C_De_-_DPLA_-_7e7e642ef67070763153cb130b413cd2.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_05.jpg",
+        "title": "File:Electrolysis, Chelsea Water Works, Broadway at Third Street, 10-inch pipe after repairing leak caused by electrolysis (compare with Nos. 6027 and 6028), Chelsea, Mass., Apr. 26, 190 - DPLA - 86679f4531c7a6ed9ae3d8679757d11f.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Electrolysis%2C_Chelsea_Water_Works%2C_Broadway_at_Third_Street%2C_10-inch_pipe_after_repairing_leak_caused_by_electrolysis_%28compare_with_Nos._6027_and_6028%29%2C_Chelsea%2C_Mass.%2C_Apr._26%2C_190_-_DPLA_-_86679f4531c7a6ed9ae3d8679757d11f.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_06.jpg",
+        "title": "File:Flow from leaking water pipe in Churchland Lane, Sedlescombe - geograph.org.uk - 7250470.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flow_from_leaking_water_pipe_in_Churchland_Lane%2C_Sedlescombe_-_geograph.org.uk_-_7250470.jpg/960px-Flow_from_leaking_water_pipe_in_Churchland_Lane%2C_Sedlescombe_-_geograph.org.uk_-_7250470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_07.jpg",
+        "title": "File:Ice formed from trough pipe leak - geograph.org.uk - 1747217.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ice_formed_from_trough_pipe_leak_-_geograph.org.uk_-_1747217.jpg/960px-Ice_formed_from_trough_pipe_leak_-_geograph.org.uk_-_1747217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_08.jpg",
+        "title": "File:Leak in the outlet pipe from a covered reservoir on the side of Gragareth - geograph.org.uk - 7898808.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Leak_in_the_outlet_pipe_from_a_covered_reservoir_on_the_side_of_Gragareth_-_geograph.org.uk_-_7898808.jpg/960px-Leak_in_the_outlet_pipe_from_a_covered_reservoir_on_the_side_of_Gragareth_-_geograph.org.uk_-_7898808.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_09.jpg",
+        "title": "File:Leaking pipe by Saltash Field - geograph.org.uk - 7324720.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Leaking_pipe_by_Saltash_Field_-_geograph.org.uk_-_7324720.jpg/960px-Leaking_pipe_by_Saltash_Field_-_geograph.org.uk_-_7324720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_10.jpg",
+        "title": "File:Leaking water pipe - Kings Orchard - geograph.org.uk - 8414903.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Leaking_water_pipe_-_Kings_Orchard_-_geograph.org.uk_-_8414903.jpg/960px-Leaking_water_pipe_-_Kings_Orchard_-_geograph.org.uk_-_8414903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_11.jpg",
+        "title": "File:Suspected Leaking Water Pipe in Glen Loth, Sutherland - geograph.org.uk - 6508585.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Suspected_Leaking_Water_Pipe_in_Glen_Loth%2C_Sutherland_-_geograph.org.uk_-_6508585.jpg/960px-Suspected_Leaking_Water_Pipe_in_Glen_Loth%2C_Sutherland_-_geograph.org.uk_-_6508585.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_leak/water_leak_12.jpg",
+        "title": "File:-2023-01-23 Burst water main, Mundesley Road, Trimingham, Norfolk.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/-2023-01-23_Burst_water_main%2C_Mundesley_Road%2C_Trimingham%2C_Norfolk.JPG/960px--2023-01-23_Burst_water_main%2C_Mundesley_Road%2C_Trimingham%2C_Norfolk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "water_clean": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/water_clean/water_clean_01.jpg",
+        "title": "File:Drinking fountain and sign.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Drinking_fountain_and_sign.jpg/960px-Drinking_fountain_and_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "garbage_dump": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_01.jpg",
+        "title": "File:Albert Place garbage problem persists.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Albert_Place_garbage_problem_persists.jpg/960px-Albert_Place_garbage_problem_persists.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_02.jpg",
+        "title": "File:Black-crowned night heron on garbage bag.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Black-crowned_night_heron_on_garbage_bag.jpg/960px-Black-crowned_night_heron_on_garbage_bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_03.jpg",
+        "title": "File:Flickr - Hugo90 - Pile It Up.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flickr_-_Hugo90_-_Pile_It_Up.jpg/960px-Flickr_-_Hugo90_-_Pile_It_Up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_04.jpg",
+        "title": "File:Garbage at Ngoa-Ekelle campus in Yaound\u00e9 (2014).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Garbage_at_Ngoa-Ekelle_campus_in_Yaound%C3%A9_%282014%29.jpg/960px-Garbage_at_Ngoa-Ekelle_campus_in_Yaound%C3%A9_%282014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_05.jpg",
+        "title": "File:Garbage pile - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Garbage_pile_-_panoramio.jpg/960px-Garbage_pile_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 3.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_06.jpg",
+        "title": "File:New Orleans - Immense Pile of Garbage - Shopping mall being cleared out 5 months after Katrina.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/New_Orleans_-_Immense_Pile_of_Garbage_-_Shopping_mall_being_cleared_out_5_months_after_Katrina.jpg/960px-New_Orleans_-_Immense_Pile_of_Garbage_-_Shopping_mall_being_cleared_out_5_months_after_Katrina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_07.jpg",
+        "title": "File:Pile That Garbage - New Orleans after Hurricane Ida.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Pile_That_Garbage_-_New_Orleans_after_Hurricane_Ida.jpg/960px-Pile_That_Garbage_-_New_Orleans_after_Hurricane_Ida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_08.jpg",
+        "title": "File:Pile of garbage (8372996320).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Pile_of_garbage_%288372996320%29.jpg/960px-Pile_of_garbage_%288372996320%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_09.jpg",
+        "title": "File:Pile of garbage (8372997400).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pile_of_garbage_%288372997400%29.jpg/960px-Pile_of_garbage_%288372997400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_10.jpg",
+        "title": "File:Pile of garbage 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pile_of_garbage_2.jpg/960px-Pile_of_garbage_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_11.jpg",
+        "title": "File:Quickly cleaned garbage pile - great job - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Quickly_cleaned_garbage_pile_-_great_job_-_panoramio.jpg/960px-Quickly_cleaned_garbage_pile_-_great_job_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/garbage_dump/garbage_dump_12.jpg",
+        "title": "File:Cleaning illegal camp on public land.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cleaning_illegal_camp_on_public_land.jpg/960px-Cleaning_illegal_camp_on_public_land.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "road_clean": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_01.jpg",
+        "title": "File:2017 11 19 101846 Vietnam SaPa Museum Road LaoCai Sapa.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2017_11_19_101846_Vietnam_SaPa_Museum_Road_LaoCai_Sapa.jpg/960px-2017_11_19_101846_Vietnam_SaPa_Museum_Road_LaoCai_Sapa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_02.jpg",
+        "title": "File:A Dublin street. (55653031468).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/A_Dublin_street._%2855653031468%29.jpg/960px-A_Dublin_street._%2855653031468%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_03.jpg",
+        "title": "File:A Dublin street. (55653031773).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/A_Dublin_street._%2855653031773%29.jpg/960px-A_Dublin_street._%2855653031773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_04.jpg",
+        "title": "File:A Dublin street. (55653103454).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_Dublin_street._%2855653103454%29.jpg/960px-A_Dublin_street._%2855653103454%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_05.jpg",
+        "title": "File:A Dublin street. (55653319425).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/A_Dublin_street._%2855653319425%29.jpg/960px-A_Dublin_street._%2855653319425%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_06.jpg",
+        "title": "File:A Dublin street scene.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A_Dublin_street_scene.jpg/960px-A_Dublin_street_scene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_07.jpg",
+        "title": "File:A street in Dublin (55651909997).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/A_street_in_Dublin_%2855651909997%29.jpg/960px-A_street_in_Dublin_%2855651909997%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_08.jpg",
+        "title": "File:A street in Dublin (55651910007).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/A_street_in_Dublin_%2855651910007%29.jpg/960px-A_street_in_Dublin_%2855651910007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_09.jpg",
+        "title": "File:Cars and street furniture in Dublin (55651909992).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Cars_and_street_furniture_in_Dublin_%2855651909992%29.jpg/960px-Cars_and_street_furniture_in_Dublin_%2855651909992%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_10.jpg",
+        "title": "File:Image from page 110 of \"City roads and pavements suited to cities of moderate size.\" (1902).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Image_from_page_110_of_%22City_roads_and_pavements_suited_to_cities_of_moderate_size.%22_%281902%29.jpg/960px-Image_from_page_110_of_%22City_roads_and_pavements_suited_to_cities_of_moderate_size.%22_%281902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "No restrictions"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_11.jpg",
+        "title": "File:Street furniture in Dublin.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Street_furniture_in_Dublin.jpg/960px-Street_furniture_in_Dublin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/road_clean/road_clean_12.jpg",
+        "title": "File:The Street railway journal (1899) (14757213234).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/The_Street_railway_journal_%281899%29_%2814757213234%29.jpg/960px-The_Street_railway_journal_%281899%29_%2814757213234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "No restrictions"
+      }
+    ],
+    "pothole": [],
+    "sanitation_issue": [],
+    "sanitation_clean": [
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_01.jpg",
+        "title": "File:Armitage Shanks urinal at Morrisons, Chingford, London 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Armitage_Shanks_urinal_at_Morrisons%2C_Chingford%2C_London_01.jpg/960px-Armitage_Shanks_urinal_at_Morrisons%2C_Chingford%2C_London_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_02.jpg",
+        "title": "File:Ellsworth W. Allen Park td (2019-06-28) 047 - Bathrooms.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ellsworth_W._Allen_Park_td_%282019-06-28%29_047_-_Bathrooms.jpg/960px-Ellsworth_W._Allen_Park_td_%282019-06-28%29_047_-_Bathrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_03.jpg",
+        "title": "File:Ellsworth W. Allen Park td (2019-06-28) 048 - Bathrooms.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ellsworth_W._Allen_Park_td_%282019-06-28%29_048_-_Bathrooms.jpg/960px-Ellsworth_W._Allen_Park_td_%282019-06-28%29_048_-_Bathrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_04.jpg",
+        "title": "File:Ellsworth W. Allen Park td (2019-06-28) 049 - Bathrooms.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ellsworth_W._Allen_Park_td_%282019-06-28%29_049_-_Bathrooms.jpg/960px-Ellsworth_W._Allen_Park_td_%282019-06-28%29_049_-_Bathrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_05.jpg",
+        "title": "File:Ellsworth W. Allen Park td (2019-06-28) 050 - Bathrooms.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ellsworth_W._Allen_Park_td_%282019-06-28%29_050_-_Bathrooms.jpg/960px-Ellsworth_W._Allen_Park_td_%282019-06-28%29_050_-_Bathrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_06.jpg",
+        "title": "File:Ellsworth W. Allen Park td (2019-06-28) 051 - Bathrooms.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ellsworth_W._Allen_Park_td_%282019-06-28%29_051_-_Bathrooms.jpg/960px-Ellsworth_W._Allen_Park_td_%282019-06-28%29_051_-_Bathrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_07.jpg",
+        "title": "File:Ellsworth W. Allen Park td (2019-06-28) 052 - Bathrooms.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ellsworth_W._Allen_Park_td_%282019-06-28%29_052_-_Bathrooms.jpg/960px-Ellsworth_W._Allen_Park_td_%282019-06-28%29_052_-_Bathrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_08.jpg",
+        "title": "File:HK \u77f3\u5858\u5480\u5e02\u653f\u5927\u5ec8 Shek Tong Tsui Public Library Study Room Femal ladies toilet out of service May 2018 IX2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/HK_%E7%9F%B3%E5%A1%98%E5%92%80%E5%B8%82%E6%94%BF%E5%A4%A7%E5%BB%88_Shek_Tong_Tsui_Public_Library_Study_Room_Femal_ladies_toilet_out_of_service_May_2018_IX2.jpg/960px-HK_%E7%9F%B3%E5%A1%98%E5%92%80%E5%B8%82%E6%94%BF%E5%A4%A7%E5%BB%88_Shek_Tong_Tsui_Public_Library_Study_Room_Femal_ladies_toilet_out_of_service_May_2018_IX2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_09.jpg",
+        "title": "File:HK \u77f3\u5858\u5480\u5e02\u653f\u5927\u5ec8 Shek Tong Tsui Public Library Study Room toilet out of service sign May 2018 IX2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/HK_%E7%9F%B3%E5%A1%98%E5%92%80%E5%B8%82%E6%94%BF%E5%A4%A7%E5%BB%88_Shek_Tong_Tsui_Public_Library_Study_Room_toilet_out_of_service_sign_May_2018_IX2.jpg/960px-HK_%E7%9F%B3%E5%A1%98%E5%92%80%E5%B8%82%E6%94%BF%E5%A4%A7%E5%BB%88_Shek_Tong_Tsui_Public_Library_Study_Room_toilet_out_of_service_sign_May_2018_IX2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_10.jpg",
+        "title": "File:ISS-57 Serena Au\u00f1\u00f3n-Chancellor cleans the space toilet in the Tranquility module.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/ISS-57_Serena_Au%C3%B1%C3%B3n-Chancellor_cleans_the_space_toilet_in_the_Tranquility_module.jpg/960px-ISS-57_Serena_Au%C3%B1%C3%B3n-Chancellor_cleans_the_space_toilet_in_the_Tranquility_module.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain"
+      },
+      {
+        "file": "data/raw/civic_datasets/wikimedia_civic/sanitation_clean/sanitation_clean_11.jpg",
+        "title": "File:The Northern Pacific Railroad and connections (cartographic material) (1893) (14780457753).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_Northern_Pacific_Railroad_and_connections_%28cartographic_material%29_%281893%29_%2814780457753%29.jpg/960px-The_Northern_Pacific_Railroad_and_connections_%28cartographic_material%29_%281893%29_%2814780457753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "No restrictions"
+      }
+    ]
+  }
+}

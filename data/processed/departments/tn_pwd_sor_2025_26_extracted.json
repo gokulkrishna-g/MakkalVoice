@@ -1,0 +1,220 @@
+{
+  "coimbatore_rules": [
+    {
+      "pdf_page": 6,
+      "excerpt": "Page 1 GOVERNMENT OF TAMIL NADU SCHEDULE OF RATES FOR THE YEAR 2025-2026 (WITH EFFECT FROM 22.07.2025) GENERAL NOTE For special nature of works, for which rates are not covered in the Schedule of Rates, such as road works, water supply, drainage, etc., separate schedule of rates issued by the respective officers / department / board are to be followed. Extra percentage other than those for the specified areas noted below, shall not be allowed. 1. CORPORATION LIMITS: An extra 10% on the Rates of Labour, Rates of Works and for Head Load shall be allowed for the works in (i) Erstwhile Chennai Cor"
+    },
+    {
+      "pdf_page": 7,
+      "excerpt": "Page 2 (vi) An extra 40% on the Rates of Labour & extra 20% on Rates of Materials, Rates of Works, Conveyance Charges and Head Load shall be allowed for works in Reserve Forest Areas. (For the hydromechanical Works) 4. FOR WORKS IN HILLS: As the transport facilities in most of the Hilly Areas are now considerably improved and as there is no necessity for allowing extra percentage as hitherto followed, the Hilly Areas are now again regrouped as detailed hereunder and the extra percentage allowable has been revised accordingly and fixed. The conveyance table approved and furnished in the schedul"
+    },
+    {
+      "pdf_page": 11,
+      "excerpt": "Page 6 (iv) The rates are considered exclusive of GST. Appropriate GST may be charged to the estimate based on prevailing GST at the time of preparation of estimate. (v) Documentation charges such as photography, videography,drone survey & as built drawings may be charged at 2% over & above the cost of estimate. (vi) Jigs and supports needed for the project shall be charged at 2.5% over & above the cost of estimate. (vii) Hand tools used in the project shall be calculated at 1% over & above the cost of estimate. (viii) Hidden labour due to natural causes like sudden rains, copious inflow, gust"
+    },
+    {
+      "pdf_page": 12,
+      "excerpt": "Page 7 STATEMENT SHOWING THE PROPOSED EXTRA PERCENTAGE ALLOWABLE AS PER GENERAL NOTE TO SCHEDULE OF RATES FOR THE YEAR 2025-2026 (WITH EFFECT FROM 22.07.2025) Sl. No. Area Percentage extra allowable on Labour Material Rate of work (where hu- man labour involved) Conveyance Head load 1 For works in (i) Erstwhile Chennai Corporation limits and the belt area of 32 km around erstwhile Chennai Corporation limits (i.e.) prior to formation of Greater Chennai Corporation, (ii) Madurai Corporation limits, (iii) Coimbatore Corporation limits and also for works in Hosur Taluk 10% - 10% - 10% 2 For works "
+    }
+  ],
+  "sample_extracted_rates": [
+    {
+      "pdf_page": 31,
+      "description": "Flooring joints 20mm thick.",
+      "unit": "RM",
+      "base_rate_inr": 1000.0
+    },
+    {
+      "pdf_page": 34,
+      "description": "Removing Large Palmyrah / Coconut Stumps",
+      "unit": "Each",
+      "base_rate_inr": 189.5
+    },
+    {
+      "pdf_page": 34,
+      "description": "Removing Small Palmyrah / Coconut Stumps",
+      "unit": "Each",
+      "base_rate_inr": 136.13
+    },
+    {
+      "pdf_page": 41,
+      "description": "W-0132 40mm dia GI Pipe Threading",
+      "unit": "Each",
+      "base_rate_inr": 50.2
+    },
+    {
+      "pdf_page": 41,
+      "description": "W-0134 50mm dia GI Pipe Threading",
+      "unit": "Each",
+      "base_rate_inr": 55.74
+    },
+    {
+      "pdf_page": 41,
+      "description": "W-0136 65mm dia GI Pipe Threading",
+      "unit": "Each",
+      "base_rate_inr": 67.39
+    },
+    {
+      "pdf_page": 41,
+      "description": "W-0138 80mm dia GI Pipe Threading",
+      "unit": "Each",
+      "base_rate_inr": 84.93
+    },
+    {
+      "pdf_page": 41,
+      "description": "W-0139 100mm dia GI Pipe Cutting",
+      "unit": "Each",
+      "base_rate_inr": 55.74
+    },
+    {
+      "pdf_page": 41,
+      "description": "W-0140 100mm dia GI Pipe Threading",
+      "unit": "Each",
+      "base_rate_inr": 112.47
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0099 Bitumen Heat Master Operator",
+      "unit": "Day",
+      "base_rate_inr": 1001.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0100 Bitumen Raker Man",
+      "unit": "Day",
+      "base_rate_inr": 1001.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0101 Mini Hot Mix Plant Operator",
+      "unit": "Day",
+      "base_rate_inr": 1001.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0102 Bitumen Sprayer Man",
+      "unit": "Day",
+      "base_rate_inr": 960.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0103 Guniting Gun Operator",
+      "unit": "Day",
+      "base_rate_inr": 911.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0104 Head Mazdoor",
+      "unit": "Day",
+      "base_rate_inr": 891.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0105 Guniting Plant Operator",
+      "unit": "Day",
+      "base_rate_inr": 874.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0106 Mazdoor-I",
+      "unit": "Day",
+      "base_rate_inr": 865.0
+    },
+    {
+      "pdf_page": 318,
+      "description": "L-0107 Mazdoor-II",
+      "unit": "Day",
+      "base_rate_inr": 701.0
+    },
+    {
+      "pdf_page": 319,
+      "description": "and Collector Streets as per Cl 3.1.2 of IRC 99-2018",
+      "unit": "RM",
+      "base_rate_inr": 2832.0
+    },
+    {
+      "pdf_page": 320,
+      "description": "M0003 Granite Kerb of 0.38m height and 0.100 m thick",
+      "unit": "RM",
+      "base_rate_inr": 1168.2
+    },
+    {
+      "pdf_page": 320,
+      "description": "M0004 Granite Slab (Machine Cut having min 50mm thick)",
+      "unit": "Sqm",
+      "base_rate_inr": 3138.8
+    },
+    {
+      "pdf_page": 321,
+      "description": "W-0225 1200mm dia",
+      "unit": "RM",
+      "base_rate_inr": 6692.42
+    },
+    {
+      "pdf_page": 321,
+      "description": "W-0226 1000mm dia",
+      "unit": "RM",
+      "base_rate_inr": 4576.18
+    },
+    {
+      "pdf_page": 321,
+      "description": "W-0227 900mm dia",
+      "unit": "RM",
+      "base_rate_inr": 4088.9
+    },
+    {
+      "pdf_page": 322,
+      "description": "W-0228 1200mm dia",
+      "unit": "RM",
+      "base_rate_inr": 301.31
+    },
+    {
+      "pdf_page": 322,
+      "description": "W-0229 1000mm dia",
+      "unit": "RM",
+      "base_rate_inr": 284.83
+    },
+    {
+      "pdf_page": 322,
+      "description": "W-0230 900mm dia",
+      "unit": "RM",
+      "base_rate_inr": 247.17
+    },
+    {
+      "pdf_page": 327,
+      "description": "W0035 Removal of Damaged Concrete Railing.",
+      "unit": "RM",
+      "base_rate_inr": 2494.17
+    },
+    {
+      "pdf_page": 327,
+      "description": "W0036 Removal of Damaged Mild Steel Railing",
+      "unit": "RM",
+      "base_rate_inr": 3781.38
+    },
+    {
+      "pdf_page": 327,
+      "description": "W0038 Repair of RCC M40 railing to bring it to the original shape.",
+      "unit": "RM",
+      "base_rate_inr": 133.0
+    },
+    {
+      "pdf_page": 328,
+      "description": "W0044 Supplying and fixing of Sliding Plate Bearing",
+      "unit": "MT",
+      "base_rate_inr": 656.26
+    },
+    {
+      "pdf_page": 328,
+      "description": "W0046 Free Bearing",
+      "unit": "MT",
+      "base_rate_inr": 637.2
+    },
+    {
+      "pdf_page": 328,
+      "description": "W0047 Fixed Bearing",
+      "unit": "MT",
+      "base_rate_inr": 770.36
+    }
+  ]
+}

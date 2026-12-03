@@ -1,0 +1,366 @@
+#,theme,mapgroup,layergroup,layers,department,subdepartment,sourcedepartment,source_dataset
+1,Boundary,Admin Boundary,Revenue,Revenue Villages,Revenue and Disaster Management Department,Survey and Settlement,Survey and Settlement,TN State GIS Portal Layer List.xlsx
+2,Boundary,Admin Boundary,Revenue,Panchayat Village Boundary,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,TN State GIS Portal Layer List.xlsx
+3,Boundary,Admin Boundary,Revenue,Taluks,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,TN State GIS Portal Layer List.xlsx
+4,Boundary,Admin Boundary,Rural,Blocks,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+5,Boundary,Admin Boundary,Revenue,Districts,Revenue and Disaster Management Department,Department of Survey and Settlement,Department of Survey and Settlement,TN State GIS Portal Layer List.xlsx
+6,Boundary,Admin Boundary,Revenue,State boundary,Revenue and Disaster Management Department,Department of Survey and Settlement,Department of Survey and Settlement,TN State GIS Portal Layer List.xlsx
+7,Boundary,Admin Boundary,Revenue,Survey Boundary,Revenue and Disaster Management Department,Department of Survey and Settlement,Department Agriculture,TN State GIS Portal Layer List.xlsx
+8,Boundary,Admin Boundary,Revenue,Sub Division Boundary,Revenue and Disaster Management Department,Department of Survey and Settlement,Department Agriculture,TN State GIS Portal Layer List.xlsx
+9,Boundary,Admin Boundary,Revenue,Government Lands,Revenue and Disaster Management Department,Department of Survey and Settlement,Department Agriculture,TN State GIS Portal Layer List.xlsx
+10,Boundary,Admin Boundary,Revenue,FMB with ULPIN,Revenue and Disaster Management Department,Department of Survey and Settlement,Department Agriculture,TN State GIS Portal Layer List.xlsx
+11,Boundary,Admin Boundary,Revenue,Tiruppur District Boundary,Revenue and Disaster Management Department,Department of Survey and Settlement,Department of Survey and Settlement,TN State GIS Portal Layer List.xlsx
+12,Boundary,Urban Local Bodies,Urban,Town Panchayat,Municipal Administration and Water Supply Department,Department of Town Panchayats (CTP),Department of Town Panchayats (CTP),TN State GIS Portal Layer List.xlsx
+13,Boundary,Urban Local Bodies,Urban,Municipalities,Municipal Administration and Water Supply Department,Department of Municipal Administration,Department of Municipal Administration,TN State GIS Portal Layer List.xlsx
+14,Boundary,Urban Local Bodies,Urban,Corporation Boundary,Municipal Administration and Water Supply Department,Department of Municipal Administration,Department of Municipal Administration,TN State GIS Portal Layer List.xlsx
+15,Boundary,Urban Local Bodies,Urban,Chennai Region Boundary,"Department of Home, Prohibition and Excise",Tamil Nadu Fire and Rescue Services,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+16,Boundary,Urban Local Bodies,jurisdiction,CUMTA Boundary,CUMTA,CUMTA,CUMTA,TN State GIS Portal Layer List.xlsx
+17,Boundary,Urban Local Bodies,Urban,Corporation Ward Boundaries,Directorate of municipal administration & Greater Chennai Corporation,Directorate of municipal administration & Greater Chennai Corporation,Directorate of municipal administration & Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+18,Boundary,Urban Local Bodies,Jurisdiction,Slum Boundary,Housing and Urban Development Department,Tamil Nadu Urban Habitat Development Board,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+19,Boundary,Urban Local Bodies,Urban,CMDA second Master plan,Housing and Urban Development Department,Chennai Metropolitan Development Authority (CMDA),Chennai Metropolitan Development Authority (CMDA),TN State GIS Portal Layer List.xlsx
+20,Boundary,Urban Local Bodies,Urban,DTCP Land Master,Housing and Urban Development Department,DTCP,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+21,Boundary,Urban Local Bodies,Urban,Municipality Ward,Municipal Administration and Water Supply Department,Department of Municipal Administration,Department of Municipal Administration,TN State GIS Portal Layer List.xlsx
+22,Boundary,Urban Local Bodies,Urban,Urban local bodies boundary,Municipal Administration and Water Supply Department,Department of Municipal Administration,Department of Municipal Administration,TN State GIS Portal Layer List.xlsx
+23,Boundary,Urban Local Bodies,Urban Local Bodies,Chennai boundary (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+24,Boundary,Urban Local Bodies,Urban Local Bodies,Chennai Ward Boundary (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+25,Boundary,Urban Local Bodies,Urban Local Bodies,Zone boundary (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+26,Boundary,Constituency,Assembly,Assembly Constituency,Public (Election) Department,Tamil Nadu State Election Commission,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+27,Boundary,Constituency,Assembly,Parliament Constituency,Public (Election) Department,Tamil Nadu State Election Commission,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+28,Boundary,Forest,jurisdiction,Reserve Forest,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+29,Boundary,Forest,Protected Area,Protected Area Sanctuaries,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+30,Boundary,Forest,jurisdiction,Forest Beat,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+31,Boundary,Forest,jurisdiction,Forest Circle,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+32,Boundary,Forest,Forest,Hill Boundary,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+33,Boundary,Forest,Forest,Forest District,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+34,Boundary,Forest,Forest,Forest Range,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+35,Boundary,Forest,Forest,Eco Sensitive Zone,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+36,Boundary,Health,jurisdiction,Health Districts,Ministries,State Crime Records Bureau,State Crime Records Bureau,TN State GIS Portal Layer List.xlsx
+37,Boundary,Emergency,jurisdiction,Police Jurisdiction Boundary,"Industries, Investment Promotion & Commerce Department",State Industries Promotion Corporation of Tamil Nadu,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+38,Boundary,Land Ownership,jurisdiction,SIPCOT Estate,"Industries, Investment Promotion & Commerce Department",State Industries Promotion Corporation of Tamil Nadu,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+39,Boundary,Land Ownership,jurisdiction,SIPCOT Estate Outer Boundary,Housing and Urban Development Department,Tamil Nadu Urban Habitat Development Board,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+40,Boundary,Coastal Zone Management,Jurisdiction,CRZ-IV A,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+41,Boundary,Coastal Zone Management,Jurisdiction,High Tide Line,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+42,Boundary,Coastal Zone Management,Jurisdiction,CRZ-IB,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+43,Boundary,Coastal Zone Management,Jurisdiction,Low Tide Line,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+44,Boundary,Coastal Zone Management,Jurisdiction,CRZ Boundary,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+45,Boundary,Coastal Zone Management,Jurisdiction,CVCA Boundary,Public (Election) Department,Tamil Nadu State Election Commission,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+46,Boundary,Coastal Zone Management,Jurisdiction,CRZ - IA,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+47,Boundary,Coastal Zone Management,Jurisdiction,CRZ - IA Mangrove Buffer,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+48,Boundary,Coastal Zone Management,Jurisdiction,CRZ -II,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+49,Boundary,Coastal Zone Management,Jurisdiction,CRZ - IV - B,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+50,Boundary,Coastal Zone Management,Jurisdiction,CRZ - III - A,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+51,Boundary,Coastal Zone Management,Jurisdiction,CRZ - III - B,"Environment, Climate Change and Forests Department",Environment department,Environment department,TN State GIS Portal Layer List.xlsx
+52,Boundary,Department Jurisdiction,jurisdiction,Postal Boundary,Digital Atlas,Digital Atlas,Digital Atlas,TN State GIS Portal Layer List.xlsx
+53,Boundary,Department Jurisdiction,jurisdiction,SADP Boundary,"Department of Planning, Development and Special Initiatives","Department of Planning, Development and Special Initiatives",Special Area Development Programme,TN State GIS Portal Layer List.xlsx
+54,Boundary,Department Jurisdiction,jurisdiction,TASMAC Region Boundary,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+55,Boundary,Department Jurisdiction,jurisdiction,State Highways Division,Highways and Minor Ports Department,State Highways,State Highways,TN State GIS Portal Layer List.xlsx
+56,Boundary,Department Jurisdiction,jurisdiction,State Highways Circle,Highways and Minor Ports Department,State Highways,State Highways,TN State GIS Portal Layer List.xlsx
+57,Boundary,Department Jurisdiction,jurisdiction,Traffic Police Jurisdiction,"Home, Prohibition and Excise Department",TIW,TIW,TN State GIS Portal Layer List.xlsx
+58,Boundary,Department Jurisdiction,jurisdiction,TNEB Circle Boundary,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+59,Boundary,Department Jurisdiction,jurisdiction,TNEB Division Boundary,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+60,Boundary,Department Jurisdiction,jurisdiction,TNEB Region Boundary,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+61,Boundary,Department Jurisdiction,jurisdiction,TNEB Subdivision Boundary,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+62,Boundary,Department Jurisdiction,jurisdiction,TNEB Section Boundary,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+63,Boundary,Department Jurisdiction,jurisdiction,Forest Administrative Boundary,"Environment, Climate Change and Forests Department",forest department,forest department,TN State GIS Portal Layer List.xlsx
+64,Boundary,Department Jurisdiction,jurisdiction,DEO Jurisdiction,School Education Department,School Education Department,Samagra Shiksha Abhiyan,TN State GIS Portal Layer List.xlsx
+65,Boundary,Department Jurisdiction,jurisdiction,SRO Boundary,Commercial Taxes and Registration Department,Department of Registration,IGR,TN State GIS Portal Layer List.xlsx
+66,Boundary,Department Jurisdiction,Jurisdiction,HACA Boundary,"Department of Planning, Development and Special Initiatives","Department of Planning, Development and Special Initiatives",Special Area Development Programme,TN State GIS Portal Layer List.xlsx
+67,Boundary,Department Jurisdiction,jurisdiction,Intelligence Boundary for Commercial Taxes,Commercial Taxes Department,Commercial Taxes Department,Commercial Taxes Department,TN State GIS Portal Layer List.xlsx
+68,Boundary,Department Jurisdiction,jurisdiction,Division Boundary for Commercial Taxes,Commercial Taxes Department,Commercial Taxes Department,Commercial Taxes Department,TN State GIS Portal Layer List.xlsx
+69,Boundary,Department Jurisdiction,jurisdiction,Zone Boundary for Commercial Taxes,Commercial Taxes Department,Commercial Taxes Department,Commercial Taxes Department,TN State GIS Portal Layer List.xlsx
+70,Boundary,Department Jurisdiction,jurisdiction,Circle Boundary for Commercial Taxes,Commercial Taxes Department,Commercial Taxes Department,Commercial Taxes Department,TN State GIS Portal Layer List.xlsx
+71,Boundary,Defence,jurisdiction,Coimbatore defence boundary,Defence,Defence,Defence,TN State GIS Portal Layer List.xlsx
+72,Boundary,Defence,jurisdiction,Defence Area,Defence,Defence,Defence,TN State GIS Portal Layer List.xlsx
+73,Boundary,Department Jurisdiction,jurisdiction,SRO Boundary,IGR,UNSPECIFIED_IN_SOURCE,IGR,TN State GIS Portal Layer List.xlsx
+74,Infrastructure,Transport,Road,Streets (S: GCC),Municipal Administration and Water Supply Department,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+75,Infrastructure,Transport,Road,Village Roads,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+76,Infrastructure,Transport,Road,Other District Roads,Highways and Minor Ports Department,Highways department,Highways department,TN State GIS Portal Layer List.xlsx
+77,Infrastructure,Transport,Road,Major District Roads,Highways and Minor Ports Department,UNSPECIFIED_IN_SOURCE,Highways and Minor Ports Department,TN State GIS Portal Layer List.xlsx
+78,Infrastructure,Transport,Road,State Highways,Highways and Minor Ports Department,UNSPECIFIED_IN_SOURCE,Highways and Minor Ports Department,TN State GIS Portal Layer List.xlsx
+79,Infrastructure,Transport,Road,National Highways,Highways and Minor Ports Department,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+80,Infrastructure,Transport,Road,Rural Roads,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,TN State GIS Portal Layer List.xlsx
+81,Infrastructure,Transport,Rail,Chennai Metro Rail Station,Chennai Metro Rail Limited,Chennai Metro Rail Limited,Chennai Metro Rail Limited,TN State GIS Portal Layer List.xlsx
+82,Infrastructure,Transport,Rail,Chennai Metro Rail Route,Chennai Metro Rail Limited,chennai metro rail limited,Chennai Metro Rail Limited,TN State GIS Portal Layer List.xlsx
+83,Infrastructure,Transport,Airport,Airport NOC Grid,Airport Authority of India,Airport Authority of India,Airport Authority of India,TN State GIS Portal Layer List.xlsx
+84,Infrastructure,Transport,Railway,Railway Line,Southern Railway,Southern Railway,Southern Railway,TN State GIS Portal Layer List.xlsx
+85,Infrastructure,Transport,Bridge,TNRD Bridge,Rural Development and Panchayat Raj,Rural Development and Panchayat Raj,Rural Development and Panchayat Raj,TN State GIS Portal Layer List.xlsx
+86,Infrastructure,Transport,Road,All Roads,Highways and Minor Ports Department,Highways department,Highways department,TN State GIS Portal Layer List.xlsx
+87,Infrastructure,Transport,Transport,Airport Location,Airport Authority of India,Airport Authority of India,Airport Authority of India,TN State GIS Portal Layer List.xlsx
+88,Infrastructure,Transport,Transport,Road of width (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+89,Infrastructure,Transport,Transport,Garraige way (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+90,Infrastructure,Transport,Airport,Airport NOC needed area,Airport Authority of India,Airport Authority of India,Airport Authority of India,TN State GIS Portal Layer List.xlsx
+91,Infrastructure,Health,Health,Primary Health Centre,Department of Health and Family Welfare,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+92,Infrastructure,Health,Health,Health Sub Centre,Department of Health and Family Welfare,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+93,Infrastructure,Health,Health,Community Health Centre,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+94,Infrastructure,Health,Health,Medical College Hospital,Department of Health and Family Welfare,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+95,Infrastructure,Health,Facilities,Sick New Born Care Units,Department of Health and Family Welfare,Tamil Nadu Medical Services Corporation (TNMSC),Tamil Nadu Medical Services Corporation (TNMSC),TN State GIS Portal Layer List.xlsx
+96,Infrastructure,Health,Speciality Hospitals,Comprehensive Emergency Obstetric and New Born Care,Department of Health and Family Welfare,Tamil Nadu Medical Services Corporation (TNMSC),Tamil Nadu Medical Services Corporation (TNMSC),TN State GIS Portal Layer List.xlsx
+97,Infrastructure,Health,Health,Sub District Hospital,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+98,Infrastructure,Health,Health,District Hospital,Department of Health and Family Welfare,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+99,Infrastructure,Health,Laboratory,Catheterization Lab,Department of Health and Family Welfare,Tamil Nadu Medical Services Corporation (TNMSC),Tamil Nadu Medical Services Corporation (TNMSC),TN State GIS Portal Layer List.xlsx
+100,Infrastructure,Health,Laboratory,Computed Tomography Scan,Department of Health and Family Welfare,Tamil Nadu Medical Services Corporation (TNMSC),Tamil Nadu Medical Services Corporation (TNMSC),TN State GIS Portal Layer List.xlsx
+101,Infrastructure,Health,Facilities,Magnetic Resonance Imaging Scan,Department of Health and Family Welfare,Tamil Nadu Medical Services Corporation (TNMSC),Tamil Nadu Medical Services Corporation (TNMSC),TN State GIS Portal Layer List.xlsx
+102,Infrastructure,Health,Health,Hospitals,Department of Health and Family Welfare,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+103,Infrastructure,Health,Health,Vertinary Clinical Center,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department",TN State GIS Portal Layer List.xlsx
+104,Infrastructure,Health,Health,Vertinary Poly Clinic,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department",TN State GIS Portal Layer List.xlsx
+105,Infrastructure,Health,Health,Vertinary Sub Center,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department",TN State GIS Portal Layer List.xlsx
+106,Infrastructure,Health,Health,Vertinary Dispensary,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department",TN State GIS Portal Layer List.xlsx
+107,Infrastructure,Health,Health,Vertinary Hospital,"Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department","Animal Husbandry, Dairying, Fisheries and Fishermen Welfare Department",TN State GIS Portal Layer List.xlsx
+108,Infrastructure,Health,Facilities,Tamilnadu Primary Health Centre,Department of Health and Family Welfare,Department of Health and Family Welfare,Department of Health and Family Welfare,TN State GIS Portal Layer List.xlsx
+109,Infrastructure,Health,Health,Directorate of Medical Services,Department of Health and Family Welfare,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+110,Infrastructure,Health,Health,Health Facilities,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+111,Infrastructure,Health,Health,Health Facilities,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+112,Infrastructure,Health,Health,1st Recommended Warehouse,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+113,Infrastructure,Health,Health,2nd Recommended Warehouse,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+114,Infrastructure,Health,Health,3rd Recommended Warehouse,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+115,Infrastructure,Health,Health,existing Line to Warehouse,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+116,Infrastructure,Education,Education,Schools,School Education,Sarva Sakhisha Abhiyan,Sarva Sakhisha Abhiyan,TN State GIS Portal Layer List.xlsx
+117,Infrastructure,Education,Higher Education,Poly Technical College,Higher Education Department,Department of Collegiate Education,Department of Collegiate Education,TN State GIS Portal Layer List.xlsx
+118,Infrastructure,Education,Higher Education,Arts College,Higher Education Department,Department of Collegiate Education,Department of Collegiate Education,TN State GIS Portal Layer List.xlsx
+119,Infrastructure,Education,Higher Education,Engineering College,Higher Education Department,Department of Collegiate Education,Department of Collegiate Education,TN State GIS Portal Layer List.xlsx
+120,Infrastructure,Education,Institution,DIET,School Education,Sarva Sakhisha Abhiyan,Sarva Sakhisha Abhiyan,TN State GIS Portal Layer List.xlsx
+121,Infrastructure,Education,Research Institution,National Knowledge Network,Ministries,National Informatics Centre,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+122,Infrastructure,Education,Scheme,National Mission on Education through Information and Communication Technology,Ministries,Department of Higher Education,"Chief Technology Officer,ITDS",TN State GIS Portal Layer List.xlsx
+123,Infrastructure,Public Utilities,Road,Bus shelter (S: GCC),Municipal Administration and Water Supply Department,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+124,Infrastructure,Public Utilities,Fuel and Oil,Petrol Bunks,Ministries,Ministry of Petroleum & Natural Gas,Ministry of Petroleum & Natural Gas,TN State GIS Portal Layer List.xlsx
+125,Infrastructure,Public Utilities,Utilities,Stadiums,Youth Welfare and Sports Development Department,Sports Development Authority,Sports Development Authority,TN State GIS Portal Layer List.xlsx
+126,Infrastructure,Public Utilities,Recreation,Tourisms,"Tourism,Culture and Religious Endowments Department",Commissionerate of Tourism,Tamil Nadu e-Governance Agency,TN State GIS Portal Layer List.xlsx
+127,Infrastructure,Public Utilities,Utilities,Women Livelihood Service Centre (WLSC),Rural Development and Panchayat Raj Department,Tamil Nadu Corporation for Development of Women,Tamil Nadu Corporation for Development of Women,TN State GIS Portal Layer List.xlsx
+128,Infrastructure,Public Utilities,Utilities,Community Skill School (CSS),Rural Development and Panchayat Raj Department,Tamil Nadu Corporation for Development of Women,Tamil Nadu Corporation for Development of Women,TN State GIS Portal Layer List.xlsx
+129,Infrastructure,Public Utilities,Utilities,Community Farm Schools (CFS),Rural Development and Panchayat Raj Department,Tamil Nadu Corporation for Development of Women,Tamil Nadu Corporation for Development of Women,TN State GIS Portal Layer List.xlsx
+130,Infrastructure,Public Utilities,Public Utilities,TASMAC Shop,TASMAC,TASMAC_OLD,TASMAC,TN State GIS Portal Layer List.xlsx
+131,Infrastructure,Public Utilities,Public Utilities,TASMAC Shop - Geotagging,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+132,Infrastructure,Public Utilities,Public Utilities,TASMAC FL2 FL3- Geotagging,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+133,Infrastructure,Public Utilities,Public Utilities,TASMAC Office- Geotagging,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+134,Infrastructure,Public Utilities,Public Utilities,Tamilnadu WAQF Board,Department of BC and MBC and Minorities Welfare,Tamil Nadu Waqf Board,Tamil Nadu Waqf Board,TN State GIS Portal Layer List.xlsx
+135,Infrastructure,Public Utilities,Public Utilities,Tamilnadu Ex Serviceman,Department of Exservicemen's Welfare,Department of Exservicemen's Welfare,Department of Exservicemen's Welfare,TN State GIS Portal Layer List.xlsx
+136,Infrastructure,Public Utilities,Public Utilities,Buildings,Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+137,Infrastructure,Utilities,Utilities,Aggregation pop,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+138,Infrastructure,Utilities,Utilities,TNSWAN pop address,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+139,Infrastructure,Utilities,Utilities,District Ring,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+140,Infrastructure,Utilities,Utilities,Free Wifi,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Chief Technology Officer ITDS,TN State GIS Portal Layer List.xlsx
+141,Infrastructure,Utilities,Utilities,GPs LIT UP,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+142,Infrastructure,Utilities,Utilities,Horizontal TNSWAN,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+143,Infrastructure,Utilities,Utilities,District headquarters,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+144,Infrastructure,Utilities,Utilities,OFC Connectivity Horizontal TNSWAN,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+145,Infrastructure,Utilities,Utilities,OFC Connectivity TNSWAN,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+146,Infrastructure,Utilities,Utilities,Package C Cables,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+147,Infrastructure,Utilities,Utilities,Super core distance,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+148,Infrastructure,Utilities,Utilities,District headquarters to aggregation pop,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+149,Infrastructure,Utilities,Utilities,Survey ae ofc,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+150,Infrastructure,Utilities,Utilities,Survey ug ofc,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+151,Infrastructure,Utilities,Utilities,District Ring distance,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+152,Infrastructure,Utilities,Utilities,Sewerage pumping station,Municipal Administration and Water Supply Department,Chennai Metropolitan Water Supply And Sewerage Board,Chennai Metropolitan Water Supply And Sewerage Board,TN State GIS Portal Layer List.xlsx
+153,Infrastructure,Utilities,Utilities,Decanting Location,Municipal Administration and Water Supply Department,Chennai Metropolitan Water Supply And Sewerage Board,Chennai Metropolitan Water Supply And Sewerage Board,TN State GIS Portal Layer List.xlsx
+154,Infrastructure,Utilities,Utilities,Metrowater Pipeline,Housing and Urban Development,Chennai Metropolitan Water Supply and Sewerage Board,Chennai Metropolitan Water Supply and Sewerage Board,TN State GIS Portal Layer List.xlsx
+155,Infrastructure,Utilities,Utilities,Sewerage Pipeline,Housing and Urban Development,Chennai Metropolitan Water Supply and Sewerage Board,Chennai Metropolitan Water Supply and Sewerage Board,TN State GIS Portal Layer List.xlsx
+156,Infrastructure,Utilities,Utilities,CMA Water Sump Location,Housing and Urban Development,Chennai Metropolitan Water Supply and Sewerage Board,Chennai Metropolitan Water Supply and Sewerage Board,TN State GIS Portal Layer List.xlsx
+157,Infrastructure,Utilities,Utilities,Metrowater Stations,Housing and Urban Development,Chennai Metropolitan Water Supply and Sewerage Board,Chennai Metropolitan Water Supply and Sewerage Board,TN State GIS Portal Layer List.xlsx
+158,Infrastructure,Utilities,Utilities,BSNL USOF Tower,BSNL,BSNL,BSNL,TN State GIS Portal Layer List.xlsx
+159,Infrastructure,Utilities,Utilities,BSNL Towers,BSNL,BSNL,BSNL,TN State GIS Portal Layer List.xlsx
+160,Infrastructure,Utilities,Utilities,Toll Plaza,Commercial Taxes,Commercial Taxes,Commercial Taxes,TN State GIS Portal Layer List.xlsx
+161,Infrastructure,Facilities,Facilities,Camera,Municipal Administration and Water Supply Department,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+162,Infrastructure,Facilities,Facilities,IOT Devices,Municipal Administration and Water Supply Department,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+163,Infrastructure,Facilities,Government Offices,Government Offices location,Public Works Department,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+164,Infrastructure,Facilities,ICDS,Anganwadi Centres,Ministries,Ministry of Women and Child Development,"Integrated Child Development Services (ICDS),Tamilnadu.",TN State GIS Portal Layer List.xlsx
+165,Infrastructure,Facilities,Public Distribution System,Public Distribution System Shop,"Co-operation,Food and Consumer Protection",Public distribution system,Public distribution system,TN State GIS Portal Layer List.xlsx
+166,Infrastructure,Facilities,Government Offices,Registration Office,"Commercial Taxes, Registration and Stamp Act, Weights and Measures",Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+167,Infrastructure,Facilities,Government Offices,District Revenue Officer,Revenue and Disaster Management Department,Commissionerate of Revenue Administration,Commissionerate of Revenue Administration,TN State GIS Portal Layer List.xlsx
+168,Infrastructure,Facilities,Government Offices,Village Panchayat Office,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,Rural Development and Panchayat Raj Department,TN State GIS Portal Layer List.xlsx
+169,Infrastructure,Facilities,Government Offices,Taluk Office,Revenue and Disaster Management Department,Commissionerate of Revenue Administration,Commissionerate of Revenue Administration,TN State GIS Portal Layer List.xlsx
+170,Infrastructure,Facilities,Government Offices - Geotagging,Government Assets,TN - Govt /  TANFINET,TN - Govt /  TANFINET,TANFINET,TN State GIS Portal Layer List.xlsx
+171,Infrastructure,Facilities,Buildings,Warehouse,"Co-operation, Food and Consumer Protection",Tamil Nadu Warehousing Corporation,Tamil Nadu Warehousing Corporation,TN State GIS Portal Layer List.xlsx
+172,Infrastructure,Facilities,Buildings,TNCSC - Godowns,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+173,Infrastructure,Facilities,Buildings,Medical Warehouse,Health and Family Welfare Department,Tamil Nadu Medical Services Corporation Limited,Tamil Nadu Medical Services Corporation Limited,TN State GIS Portal Layer List.xlsx
+174,Government Office/Facilities,Facilities,Facilities,Direct Purchase Centers Mayiladuthurai,Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+175,Infrastructure,Facilities,Buildings,TNCSC - Operational Godown,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+176,Infrastructure,Facilities,Buildings,TNCSC - Buffer Godown,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+177,Infrastructure,Facilities,Buildings,TNCSC - Semi-Covered Godown,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+178,Infrastructure,Facilities,Buildings,TNCSC - CAP,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+179,Infrastructure,Facilities,Buildings,TNCSC - Rail Heads,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+180,Infrastructure,Facilities,Buildings,TNCSC - MRM,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+181,Infrastructure,Facilities,Buildings,TNCSC - Weighbridges,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+182,Infrastructure,Facilities,Buildings,TNCSC - Hulling Agents,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+183,Infrastructure,Facilities,Buildings,TNCSC - Kerosene Bunks,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+184,Infrastructure,Facilities,Buildings,TNCSC - ADS,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+185,Infrastructure,Facilities,Buildings,TNCSC - AADS,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+186,Infrastructure,Facilities,Buildings,TNCSC - Petrol and Gas Agency,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+187,Infrastructure,Facilities,Buildings,TNCSC - CRS,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+188,Infrastructure,Facilities,Buildings,TNCSC - Direct Purchase Centers,"Co-operation,Food and Consumer Protection",Tamilnadu Civil Supplies Corporation,Tamilnadu Civil Supplies Corporation,TN State GIS Portal Layer List.xlsx
+189,Infrastructure,Public Facilities,Hostels,Hostels,School Education,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+190,Infrastructure,Public Facilities,Public Facilities,Common Service Centres,Information Technology and Digital Services Department,Tamil Nadu e-Governance Agency,Tamil Nadu e-Governance Agency,TN State GIS Portal Layer List.xlsx
+191,Infrastructure,Public Facilities,Public Facilities,Primary Agricultural Co-Operative Credit Society,Agriculture and Farmers Welfare department,Department of Agriculture,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+192,Infrastructure,Public Facilities,Museum,Museums,Public Works Department,Public Works Department,Public Works Department,TN State GIS Portal Layer List.xlsx
+193,Infrastructure,Public Facilities,Pilgrim Center,Pilgrim Centre,"Tourism,Culture and Religious Endowments Department",Hindu Religious and Charitable Endowments Department,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+194,Infrastructure,Public Facilities,Burial Ground,Burial Ground,Revenue and Disaster Management Department,Survey and Settlement,Survey and Settlement,TN State GIS Portal Layer List.xlsx
+195,Infrastructure,Public Facilities,Public Facilities,Uzhavar Santhai,Agriculture and Farmers Welfare department,Agriculture and Farmers Welfare department,TIDCO,TN State GIS Portal Layer List.xlsx
+196,Infrastructure,Public Facilities,Public Facilities,Regulated Market,Agriculture and Farmers Welfare department,Agriculture and Farmers Welfare department,TIDCO,TN State GIS Portal Layer List.xlsx
+197,Infrastructure,Public Facilities,Public Facilities,Cold Storages,Agriculture and Farmers Welfare department,Agriculture and Farmers Welfare department,TIDCO,TN State GIS Portal Layer List.xlsx
+198,Infrastructure,Public Facilities,Public Facilities,Aadhar Enrollment Center,TNeGA,IT Department,TNeGA,TN State GIS Portal Layer List.xlsx
+199,Infrastructure,Public Facilities,Public Facilities,Tamilnadu Buildings,TNeGA,IT Department,TNeGA,TN State GIS Portal Layer List.xlsx
+200,Infrastructure,Public Facilities,Public Facilities,TNEB Buildings,TNAGEDCO,TNEB,TNEB,TN State GIS Portal Layer List.xlsx
+201,Infrastructure,Public Facilities,Public Facilities,Monuments,Archaeological Survey of India,Archaeological Survey of India,Archaeological Survey of India,TN State GIS Portal Layer List.xlsx
+202,Infrastructure,Public Facilities,Public Facilities,Amma Unavagam (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+203,Infrastructure,Public Facilities,Public Facilities,ASI Sites,Archaeological Survey of India,Archaeological Survey of India,Archaeological Survey of India,TN State GIS Portal Layer List.xlsx
+204,Infrastructure,Public Facilities,Public Facilities,Region office (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+205,Infrastructure,Public Facilities,Public Facilities,Parking Area (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+206,Infrastructure,Public Facilities,Public Facilities,Parks (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+207,Infrastructure,Public Facilities,Public Facilities,Toilets (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+208,Infrastructure,Public Facilities,Public Facilities,Trees (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+209,Infrastructure,Public Facilities,Public Facilities,Ward office (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+210,Infrastructure,Public Facilities,Public Facilities,Schools (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+211,Infrastructure,Public Facilities,Public Facilities,Zone office (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+212,Infrastructure,Public Facilities,Public Facilities,Street lights (S: GCC),Greater Chennai Corporation,Greater Chennai Corporation,Greater Chennai Corporation,TN State GIS Portal Layer List.xlsx
+213,Infrastructure,Public Facilities,Public Facilities,Treasuries,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+214,Infrastructure,Energy,Energy,Substation Location,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+215,Infrastructure,Energy,Energy,HT Feeder line,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+216,Infrastructure,Energy,Energy,Distribution Transformer,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+217,Infrastructure,Energy,Energy,TNEB Section Office,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+218,Infrastructure,Energy,Energy,Asset HT Line,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+219,Infrastructure,Energy,Energy,Asset LT Line,Energy Department,Tamilnadu Electricity Board Limited,Tamilnadu Electricity Board Limited,TN State GIS Portal Layer List.xlsx
+220,Infrastructure,Water Bodies,water bodies,Drainage,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+221,Water Bodies,Water Bodies,Water,Tanks,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+222,Infrastructure,Water Bodies,Water,Reservoir,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+223,Water Bodies,Water Bodies,Utilities,Rain Gauge,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+224,Water Bodies,Water Bodies,water bodies,River,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+225,Water Bodies,Water Bodies,water bodies,MicroWatersheds,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+226,Water Bodies,Water Bodies,water bodies,Subcatchment,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+227,Water Bodies,Water Bodies,water bodies,Catchment,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+228,Water Bodies,Water Bodies,water bodies,Sub Basin,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+229,Water Bodies,Water Bodies,water bodies,Basin,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+230,Water Bodies,Water Bodies,water bodies,Region,Water Resource Departments,UNSPECIFIED_IN_SOURCE,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+231,Water Bodies,Water Bodies,water bodies,Reservoirs NRSC,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+232,Water Bodies,Water Bodies,water bodies,Waterbodies point NRSC,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+233,Water Bodies,Water Bodies,water bodies,Waterbodies NRSC,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+234,Water Bodies,Water Bodies,water bodies,Pallikaranai Ramsar NOC,Wetland Authority,Wetland Authority,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+235,Water Bodies,Water Bodies,water bodies,Pallikaranai Ramsar NOC 1 Km,Wetland Authority,Wetland Authority,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+236,Natural,Physical Resources,Landuse,Landuse - SIS-DP,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+237,Natural,Physical Resources,Landuse,Landuse 2015 and 2016,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+238,Natural,Physical Resources,Landuse,Landuse 2011 and 2012,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+239,Natural,Physical Resources,Landuse,Landuse 2005 and 2006,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+240,Natural,Physical Resources,Sericulture,Sericulture,"Handlooms, Handicrafts, Textiles and Khadi Department",Sericulture Department,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+241,Natural,Physical Resources,Physical Resources,Mines,Department of Geology and Mining,UNSPECIFIED_IN_SOURCE,Department of Geology and Mining,TN State GIS Portal Layer List.xlsx
+242,Natural,Physical Resources,Physical Resources,Soil,Agriculture Engineering Department,UNSPECIFIED_IN_SOURCE,Agriculture Engineering Department,TN State GIS Portal Layer List.xlsx
+243,Natural,Physical Resources,Physical Resources,Geology,Municipal Administration and Water Supply Department,Tamil Nadu Water Supply and Drainage Board,Tamil Nadu Water Supply and Drainage Board,TN State GIS Portal Layer List.xlsx
+244,Natural,Physical Resources,Physical Resources,Geomorphology,Municipal Administration and Water Supply Department,Tamil Nadu Water Supply and Drainage Board,Tamil Nadu Water Supply and Drainage Board,TN State GIS Portal Layer List.xlsx
+245,Natural,Physical Resources,Physical Resources,Mines Lease,Department of Geology and Mining,Department of Geology and Mining,Department of Geology and Mining,TN State GIS Portal Layer List.xlsx
+246,Natural,Elevation,Elevation,Contours,Information Technology and Digital Services Department,TamilNadu e-Governance Agency,TamilNadu e-Governance Agency,TN State GIS Portal Layer List.xlsx
+247,land records,Land Ownership,Temple land,DGPS Points of Temple lands,"Tourism,Culture and Religious Endowments Department",Hindu Religious & Charitable Endowments Department,Hindu Religious & Charitable Endowments Department,TN State GIS Portal Layer List.xlsx
+248,land records,Land Ownership,Temple land,Temple lands,"Tourism,Culture and Religious Endowments Department",Hindu Religious & Charitable Endowments Department,Hindu Religious & Charitable Endowments Department,TN State GIS Portal Layer List.xlsx
+249,Habitation,Habitation,Built up,Habitation,Rural Development and Panchayat Raj Department/NRSC,Rural Development and Panchayat Raj Department/NRSC,Rural Development and Panchayat Raj Department/NRSC,TN State GIS Portal Layer List.xlsx
+250,Habitation,Habitation,Built up,Settlement Area,National Remote Sensing Centre,National Remote Sensing Centre,National Remote Sensing Centre,TN State GIS Portal Layer List.xlsx
+251,Habitation,Habitation,Built up,SADP_Habitation,State Planning Commission,State Planning Commission,Special Area Development Programme,TN State GIS Portal Layer List.xlsx
+252,Emergency Facilities,Health,Ambulance Base Location,Ambulance Base Location,Department of Health and Family Welfare,UNSPECIFIED_IN_SOURCE,108 Ambulance,TN State GIS Portal Layer List.xlsx
+253,Emergency Facilities,Emergency,Emergency,Police Stations,"Home, Prohibition and Excise Department",State Crime Records Bureau,State Crime Records Bureau,TN State GIS Portal Layer List.xlsx
+254,Emergency Facilities,Emergency,Emergency,Fire Stations,"Home, Prohibition and Excise Department",Tamil Nadu Fire & Rescue Services,Tamil Nadu Fire & Rescue Services,TN State GIS Portal Layer List.xlsx
+255,Emergency Facilities,Emergency,Emergency,Police Point of Interest,Ministries,State Crime Records Bureau,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+256,Misc,Scheme,Facilities,Indira Gandhi Awas Yojana - free houses,Ministries,Ministry of Rural Development,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+257,Misc,Scheme,Farming,Integrated Farming Cluster,Rural Development and Panchayat Raj Department,Tamil Nadu Corporation for Development of Women,Tamil Nadu Corporation for Development of Women,TN State GIS Portal Layer List.xlsx
+258,Misc,Scheme,Farming,Natural Framing Cluster,Rural Development and Panchayat Raj Department,Tamil Nadu Corporation for Development of Women,Tamil Nadu Corporation for Development of Women,TN State GIS Portal Layer List.xlsx
+259,Misc,Scheme,Farming,Seed Production Cluster,Rural Development and Panchayat Raj Department,Tamil Nadu Corporation for Development of Women,Tamil Nadu Corporation for Development of Women,TN State GIS Portal Layer List.xlsx
+260,Misc,Misc,Misc,Multipurpose Evacuation Shelter,Revenue and Disaster Management Department,State Disaster Management Authority,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+261,Misc,Misc,Misc,Flood Innundation Area,Revenue and Disaster Management Department,State Disaster Management Authority,State Disaster Management Authority,TN State GIS Portal Layer List.xlsx
+262,Misc,Misc,Misc,Earthquake Zone,Revenue and Disaster Management Department,State Disaster Management Authority,State Disaster Management Authority,TN State GIS Portal Layer List.xlsx
+263,Misc,Misc,Misc,Vulnerable Locations,Revenue and Disaster Management Department,State Disaster Management Authority,UNSPECIFIED_IN_SOURCE,TN State GIS Portal Layer List.xlsx
+264,Department Specific Layers,TANFINET,TANFINET,optical line terminal (OLT),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+265,Department Specific Layers,TANFINET,TANFINET,Aerial OFC,Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+266,Department Specific Layers,TANFINET,TANFINET,Block office (TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+267,Department Specific Layers,TANFINET,TANFINET,DPR 230KV Link (TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+268,Department Specific Layers,TANFINET,TANFINET,DPR Link (TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+269,Department Specific Layers,TANFINET,TANFINET,UG OFC (TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+270,Department Specific Layers,TANFINET,TANFINET,District Ring Line (TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+271,Department Specific Layers,TANFINET,TANFINET,Government office PoP(TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+272,Department Specific Layers,TANFINET,TANFINET,Gram Panchayat Office (TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+273,Department Specific Layers,TANFINET,TANFINET,State Ring Line (TANFINET),Information Technology and Digital Services Department,Tamil Nadu FibreNet Corporation Limited (TANFINET),Tamil Nadu FibreNet Corporation Limited (TANFINET),TN State GIS Portal Layer List.xlsx
+274,Department Specific Layers,Registration Department,Registration Department,Land anomalies Sankaran kovil,Registration Department,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+275,Department Specific Layers,Registration Department,Registration Department,Land anomalies tiruvallur,Registration Department,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+276,Department Specific Layers,TNRD,TNRD,Public Facilities,Rural Development and Panchayat Raj Department/NRSC,Rural Development and Panchayat Raj Department/NRSC,Rural Development and Panchayat Raj Department/NRSC,TN State GIS Portal Layer List.xlsx
+277,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,2019 Accident Cluster,Department of Health and Family Welfare,Emergency Management and Research Institute,Emergency Management and Research Institute,TN State GIS Portal Layer List.xlsx
+278,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,2019 Accidents Location,Department of Health and Family Welfare,Emergency Management and Research Institute,Emergency Management and Research Institute,TN State GIS Portal Layer List.xlsx
+279,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,2019 ambulance to Accidents cluster,Department of Health and Family Welfare,Emergency Management and Research Institute,Emergency Management and Research Institute,TN State GIS Portal Layer List.xlsx
+280,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,2019 accidents cluster for more then 20 accidents,Department of Health and Family Welfare,Emergency Management and Research Institute,Emergency Management and Research Institute,TN State GIS Portal Layer List.xlsx
+281,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,Accidents Hotspot SCRB,"Home, Prohibition and Excise Department",State Crime Records Bureau,State Crime Records Bureau,TN State GIS Portal Layer List.xlsx
+282,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,2019 accidents cluster center place,Department of Health and Family Welfare,Emergency Management and Research Institute,Emergency Management and Research Institute,TN State GIS Portal Layer List.xlsx
+283,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,Accidents hotspot point IIT,"Home, Prohibition and Excise Department",State Crime Records Bureau,State Crime Records Bureau,TN State GIS Portal Layer List.xlsx
+284,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,Accidents hotspot buffer IIT,"Home, Prohibition and Excise Department",State Crime Records Bureau,State Crime Records Bureau,TN State GIS Portal Layer List.xlsx
+285,Analysis,Accident hotspot Analysis,Accident hotspot Analysis,Accidents Hotspot SCRB Phase 2,"Home, Prohibition and Excise Department",State Crime Records Bureau,State Crime Records Bureau,TN State GIS Portal Layer List.xlsx
+286,Analysis,Village Bifurcation,Village Bifurcation,Revenue village Bifurcation,Revenue and Disaster Management Department,Revenue and Disaster Management Department,Survey and Settlement,TN State GIS Portal Layer List.xlsx
+287,Government Office/Facilities,Health,Health,District Hospital,Health and Family Welfare Department,Department of Public Health & Preventive Medicine,Department of Public Health & Preventive Medicine,TN State GIS Portal Layer List.xlsx
+288,TASMAC,TASMAC Analysis,Public Utilities,TASMAC Shop,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+289,TASMAC,TASMAC Analysis,Public Utilities,TASMAC 100 Meters Cluster,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+290,TASMAC,TASMAC Analysis,Public Utilities,TASMAC 500 Meters Cluster,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+291,TASMAC,TASMAC Analysis,Public Utilities,"Sensitive Places (Institution, Religious Places, Bus Stand)",TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+292,TASMAC,TASMAC Analysis,Public Utilities,"Within 500 m from TASMAC (Institution, Religious Places, Bus Stand)",TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+293,TASMAC,TASMAC Analysis,Public Utilities,Facilites 500 Meters Cluster,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+294,TASMAC,TASMAC Analysis,Public Utilities,Facilites 100 Meters Cluster,TASMAC,TASMAC,TASMAC,TN State GIS Portal Layer List.xlsx
+295,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Roads Types Parcels,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+296,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Roads Parcels,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+297,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Distance from Land Parcels to Nearest Road,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+298,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Road Adjoining Parcels,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+299,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Distance from Land Parcels to Nearest School,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+300,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Distance from Land Parcels to Nearest College,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+301,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Distance from Land Parcels to Nearest Railway Station,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+302,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Distance from Land Parcels to Nearest Health Facility,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+303,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Distance from Land Parcels to Nearest Fuel Station,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+304,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Crop Classification,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+305,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Landuse,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+306,GLV Revision : TPRU,TPRU: Rural,Public Utilities,IGR Land Type,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+307,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Dry Manaavari Land Types - III Anamolies,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+308,GLV Revision : TPRU,TPRU: Rural,Public Utilities,Vilage Basevalue Different from Actual Guideline value,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+309,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Street with Guideline Value,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+310,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Road Block,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+311,GLV Revision : TPRU,TPRU: Urban,Public Utilities,GLV Before Normalization,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+312,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Existing GLV For Land Parcel,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+313,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Revised Base Price,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+314,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Road type based on Width,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+315,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel with Road type,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+316,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Tamil Nilam Land Classification,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+317,GLV Revision : TPRU,TPRU: Urban,Public Utilities,CMDA Land Classification,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+318,GLV Revision : TPRU,TPRU: Urban,Public Utilities,IGR Land Classification,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+319,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Schools,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+320,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Collages,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+321,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Park,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+322,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Cenima Theatre,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+323,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Railway Station,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+324,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Bus Route,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+325,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Metro Station,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+326,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Petrol Bunk,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+327,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Land Parcel Near by Beach,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+328,GLV Revision : TPRU,TPRU: Urban,Public Utilities,Revised GLV,IGR,Registration Department,Registration Department,TN State GIS Portal Layer List.xlsx
+329,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Manhole Line,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+330,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,DTCP Master Plan,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+331,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Roads,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+332,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Underground Drainage,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+333,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Utilities,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+334,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Ward Boundaries,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+335,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Water Flow Direction,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+336,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Water Pipeline,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+337,PM Gati Sakthi,SASCI - DMA,UNSPECIFIED_IN_SOURCE,Asset Mapping,DMA,DMA,DMA,TN State GIS Portal Layer List.xlsx
+338,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,more then 5 Acre Govt Lands around Villupuram Tindivanam Town,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+339,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,3 Acre to 5 Acre Govt Lands around Villupuram Tindivanam Town,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+340,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Villupuram & Tindivanam Town 10 KM Buffer,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+341,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Govt Lands Morethen 5 Acre,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+342,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Govt Lands Morethen 50 Acre,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+343,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,"Other Government Lands (Except Transport, WB,RF)",DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+344,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,All Govt Lands for Villupuram District,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+345,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Villupuram District Boundary,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+346,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Villupuram & Tindivanam Town Boundary,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+347,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Trichy District Boundary,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+348,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Govt Lands Categories for Trichy,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+349,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,3 Acre to 5 Acre Govt Lands,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+350,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Govt Lands Cluster Boundary for Trichy - More than 100 Acres,Revenue Department,Revenue Department,Revenue Department,TN State GIS Portal Layer List.xlsx
+351,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Govt Lands Morethen 5 Acre,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+352,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Govt Lands Morethen 50 Acre,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+353,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,"Kallakurichi Government Land WB,RF,Roads",Revenue Department,Revenue Department,Revenue Department,TN State GIS Portal Layer List.xlsx
+354,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Vacant Govt Lands with in - More than 100 Acres Clusters,Revenue Department,Revenue Department,Revenue Department,TN State GIS Portal Layer List.xlsx
+355,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,"Other Government Lands (Except Transport, WB,RF)",DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+356,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,"Kallakurichi Government Land- except WB,RF,Roads",Revenue Department,Revenue Department,Revenue Department,TN State GIS Portal Layer List.xlsx
+357,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,All Govt Lands for Trichy,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+358,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Kallakurichi Govt Lands packets,Revenue Department,Revenue Department,Revenue Department,TN State GIS Portal Layer List.xlsx
+359,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Govt Lands for Dhuraiyur,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+360,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Kallakurichi District Boundary,Revenue Department,Revenue Department,Revenue Department,TN State GIS Portal Layer List.xlsx
+361,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Villupuram Dry land Cluster,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+362,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Villupuram Dry land parcels,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+363,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Villupuram Dry land Clusters from highways,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+364,Land Information,Govt Land Information,UNSPECIFIED_IN_SOURCE,Villupuram Dry land parcels from highways,DOSS,DOSS,DOSS,TN State GIS Portal Layer List.xlsx
+365,Land Information,Land Registration Related Info,UNSPECIFIED_IN_SOURCE,Land Guideline Value,IGR,IGR,IGR,TN State GIS Portal Layer List.xlsx

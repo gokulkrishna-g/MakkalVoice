@@ -1,0 +1,79 @@
+[
+  {
+    "dataset": "Coimbatore CCMC Wards (KML)",
+    "total_in": 100,
+    "total_out": 100,
+    "duplicates_removed": 0,
+    "nulls_found": 0,
+    "invalid_geom_fixed": 0,
+    "crs": "EPSG:4326",
+    "covers_coimbatore": true,
+    "notes": "100 wards across 5 zones; total area 258.48 sq.km; bounds=[76.8577, 10.9144, 77.0629, 11.1055]"
+  },
+  {
+    "dataset": "Coimbatore OSM Roads (4 tiled Overpass extracts)",
+    "total_in": 35300,
+    "total_out": 35039,
+    "duplicates_removed": 261,
+    "nulls_found": 9787,
+    "invalid_geom_fixed": 0,
+    "crs": "EPSG:4326",
+    "covers_coimbatore": true,
+    "notes": "35039 unique roads (25252 intersecting CCMC wards, 1507 major arterials)"
+  },
+  {
+    "dataset": "Coimbatore OSM Civic Infrastructure & Waterways",
+    "total_in": 689,
+    "total_out": 399,
+    "duplicates_removed": 290,
+    "nulls_found": 74,
+    "invalid_geom_fixed": 0,
+    "crs": "EPSG:4326",
+    "covers_coimbatore": true,
+    "notes": "399 unique assets (325 inside CCMC wards); counts={'waterway_canal': 143, 'water_body_lake': 105, 'stormwater_drain': 41, 'power_infrastructure': 33, 'public_sanitation_water': 22, 'water_supply_asset': 21, 'government_office': 20, 'street_light': 7, 'solid_waste_point': 6, 'sewer_drain_asset': 1}"
+  },
+  {
+    "dataset": "Coimbatore Rainfall (Open-Meteo ERA5 2021-2025)",
+    "total_in": 1826,
+    "total_out": 1826,
+    "duplicates_removed": 0,
+    "nulls_found": 0,
+    "invalid_geom_fixed": 0,
+    "crs": "Point (11.0168, 76.9558) EPSG:4326",
+    "covers_coimbatore": true,
+    "notes": "Annual avg rainfall ~1320.2 mm/yr; 27 heavy rain days (>=30mm)"
+  },
+  {
+    "dataset": "TN State GIS Layer List.xlsx",
+    "total_in": 365,
+    "total_out": 365,
+    "duplicates_removed": 0,
+    "nulls_found": 94,
+    "invalid_geom_fixed": 0,
+    "crs": "Tabular (Tamil Nadu State)",
+    "covers_coimbatore": true,
+    "notes": "Normalized placeholder 't' and blank fields to UNSPECIFIED_IN_SOURCE; preserved original source columns."
+  },
+  {
+    "dataset": "TN PWD Schedule of Rates 2025-26 PDF",
+    "total_in": 393,
+    "total_out": 6,
+    "duplicates_removed": 0,
+    "nulls_found": 0,
+    "invalid_geom_fixed": 0,
+    "crs": "Tamil Nadu / Coimbatore Corp (+10% uplift)",
+    "covers_coimbatore": true,
+    "notes": "Extracted Coimbatore +10% Corporation uplift rules and 33 raw rate lines across 393 pages."
+  },
+  {
+    "dataset": "Mumbai BMC Reference Dataset (2018-2024)",
+    "total_in": 960000,
+    "total_out": 13,
+    "duplicates_removed": 0,
+    "nulls_found": 0,
+    "invalid_geom_fixed": 0,
+    "crs": "Mumbai BMC (NOT Coimbatore)",
+    "covers_coimbatore": false,
+    "notes": "Processed all 960,000 training rows into external calibration priors; strictly excluded from Coimbatore complaint tables."
+  }
+]

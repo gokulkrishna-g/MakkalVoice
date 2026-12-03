@@ -1,0 +1,182 @@
+[
+  {
+    "source": "OpenStreetMap Overpass",
+    "url": "https://overpass-api.de/api/interpreter",
+    "target_path": "data\\raw\\openstreetmap\\coimbatore_roads_major.json",
+    "status": "FAILED",
+    "licence": "ODbL 1.0",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:50:00.147139+00:00",
+    "notes": "HTTP 200: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3."
+  },
+  {
+    "source": "OpenStreetMap Overpass",
+    "url": "https://overpass-api.de/api/interpreter",
+    "target_path": "data\\raw\\openstreetmap\\coimbatore_roads_local_north.json",
+    "status": "FAILED",
+    "licence": "ODbL 1.0",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:50:09.943095+00:00",
+    "notes": "HTTP 200: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3."
+  },
+  {
+    "source": "OpenStreetMap Overpass",
+    "url": "https://overpass-api.de/api/interpreter",
+    "target_path": "data\\raw\\openstreetmap\\coimbatore_roads_local_south.json",
+    "status": "DOWNLOADED",
+    "licence": "ODbL 1.0",
+    "bytes_saved": 7496461,
+    "retrieved_at": "2026-12-03T12:50:56.733725+00:00",
+    "notes": "Downloaded 13556 OSM elements for Coimbatore bbox"
+  },
+  {
+    "source": "OpenStreetMap Overpass",
+    "url": "https://overpass-api.de/api/interpreter",
+    "target_path": "data\\raw\\openstreetmap\\coimbatore_waterways_drains_geom.json",
+    "status": "FAILED",
+    "licence": "ODbL 1.0",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:51:04.044557+00:00",
+    "notes": "HTTP 200: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3."
+  },
+  {
+    "source": "OpenStreetMap Overpass",
+    "url": "https://overpass-api.de/api/interpreter",
+    "target_path": "data\\raw\\openstreetmap\\coimbatore_civic_utilities.json",
+    "status": "CACHED",
+    "licence": "ODbL 1.0",
+    "bytes_saved": 22216,
+    "retrieved_at": "2026-12-03T12:51:04.045068+00:00",
+    "notes": "Already downloaded coimbatore_civic_utilities.json"
+  },
+  {
+    "source": "TN MAWS Policy Note 2025-26",
+    "url": "https://cms.tn.gov.in/cms_migrated/document/docfiles/maws_e_pn_2025_26.pdf",
+    "target_path": "data\\raw\\state_gis\\maws_e_pn_2025_26.pdf",
+    "status": "DOWNLOADED",
+    "licence": "Govt of Tamil Nadu Public Document",
+    "bytes_saved": 5896754,
+    "retrieved_at": "2026-12-03T12:51:12.735783+00:00",
+    "notes": "Downloaded official TN Municipal Administration & Water Supply Policy Note 2025-26 PDF"
+  },
+  {
+    "source": "TN State GIS Portal",
+    "url": "https://stategisportal.nic.in/stategisportal/Home/Map/33",
+    "target_path": "-",
+    "status": "NETWORK_BLOCKED_OR_TIMEOUT",
+    "licence": "Govt of Tamil Nadu / NIC",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:51:13.459215+00:00",
+    "notes": "Direct automated fetch failed (HTTPSConnectionPool(host='stategisportal.nic.in', port=443): Max retries exceeded with url: /stategisportal/Home/Map/33 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)')))); layer metadata reused from existing Layer List.xlsx."
+  },
+  {
+    "source": "IMD API Reference",
+    "url": "https://api.imd.gov.in/public/api_reference.html",
+    "target_path": "data/raw/imd/imd_api_reference.html",
+    "status": "PROBED_HTTP_200",
+    "licence": "India Meteorological Department",
+    "bytes_saved": 58835,
+    "retrieved_at": "2026-12-03T12:51:15.947211+00:00",
+    "notes": "IMD API reference fetched; live IMD weather APIs require IP whitelisting / API credentials from IMD."
+  },
+  {
+    "source": "IMD Coimbatore Station 43321",
+    "url": "https://mausam.imd.gov.in/api/current_wx_api.php?id=43321",
+    "target_path": "data/raw/imd/imd_43321_probe.txt",
+    "status": "REQUIRES_AUTH_OR_WHITELIST",
+    "licence": "IMD",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:51:23.639113+00:00",
+    "notes": "HTTP 401: Your IP/Domain 106.192.74.241 needs to be whitelisted"
+  },
+  {
+    "source": "data.gov.in Rainfall Catalog",
+    "url": "https://www.data.gov.in/catalog/rainfall",
+    "target_path": "data/raw/data_gov_rainfall/data_gov_rainfall_catalog.html",
+    "status": "PROBED_HTTP_200",
+    "licence": "NDSAP / Govt of India",
+    "bytes_saved": 1150596,
+    "retrieved_at": "2026-12-03T12:51:27.455750+00:00",
+    "notes": "Catalog page fetched; data.gov.in Resource API requires a registered user API key (`api-key`) for programmatic CSV/JSON query."
+  },
+  {
+    "source": "Open-Meteo Historical Archive (Coimbatore)",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=11.0168&longitude=76.9558&start_date=2021-01-01&end_date=2025-12-31&daily=precipitation_sum,rain_sum,precipitation_hours,temperature_2m_max,temperature_2m_min&timezone=Asia%2FKolkata",
+    "target_path": "data\\raw\\data_gov_rainfall\\coimbatore_openmeteo_rainfall_2021_2025.json",
+    "status": "DOWNLOADED",
+    "licence": "CC BY 4.0 (ERA5/Open-Meteo)",
+    "bytes_saved": 68785,
+    "retrieved_at": "2026-12-03T12:51:31.174838+00:00",
+    "notes": "Downloaded 1826 daily rainfall & weather observations (2021-2025) for Coimbatore (11.0168, 76.9558)"
+  },
+  {
+    "source": "OpenCity CKAN (coimbatore)",
+    "url": "https://data.opencity.in/api/3/action/package_search?q=coimbatore&rows=20",
+    "target_path": "data\\raw\\opencity\\opencity_search_coimbatore.json",
+    "status": "FAILED",
+    "licence": "Open Data",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:51:32.391216+00:00",
+    "notes": "HTTP 403"
+  },
+  {
+    "source": "OpenCity CKAN (city_services)",
+    "url": "https://data.opencity.in/api/3/action/package_search?q=City%20Services&rows=20",
+    "target_path": "data\\raw\\opencity\\opencity_search_city_services.json",
+    "status": "FAILED",
+    "licence": "Open Data",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:51:33.050662+00:00",
+    "notes": "HTTP 403"
+  },
+  {
+    "source": "OpenCity CKAN (tamil_nadu_water)",
+    "url": "https://data.opencity.in/api/3/action/package_search?q=tamil%20nadu%20drainage%20water&rows=20",
+    "target_path": "data\\raw\\opencity\\opencity_search_tamil_nadu_water.json",
+    "status": "FAILED",
+    "licence": "Open Data",
+    "bytes_saved": 0,
+    "retrieved_at": "2026-12-03T12:51:33.756027+00:00",
+    "notes": "HTTP 403"
+  },
+  {
+    "source": "data.gov.in Search (Coimbatore)",
+    "url": "https://www.data.gov.in/search?title=coimbatore",
+    "target_path": "data/raw/data_gov/data_gov_coimbatore_search.html",
+    "status": "PROBED_HTTP_200",
+    "licence": "NDSAP / Govt of India",
+    "bytes_saved": 1126954,
+    "retrieved_at": "2026-12-03T12:51:34.611912+00:00",
+    "notes": "Search page fetched; programmatic OGD API requires registered API key (`api-key`) and JS-rendered dataset downloads."
+  },
+  {
+    "source": "Mendeley Data API (zndzygc3p3/2)",
+    "url": "https://data.mendeley.com/public-api/datasets/zndzygc3p3",
+    "target_path": "data\\raw\\existing_downloads\\mendeley_zndzygc3p3\\dataset_metadata.json",
+    "status": "DOWNLOADED",
+    "licence": "CC BY 4.0 (Mendeley)",
+    "bytes_saved": 3683138,
+    "retrieved_at": "2026-12-03T12:51:37.831264+00:00",
+    "notes": "Retrieved 4938 file records: [('Img (1).jpeg', 9739), ('Img (1).jpg', 70454), ('Img (1).jpg', 4589323), ('IMG (1).jpg', 6538628), ('img (1).jpg', 37546), ('IMG (1).mp4', 2852374), ('Img (1).png', 4629546), ('Img (10).jpeg', 10057), ('Img (10).jpg', 333549), ('IMG (10).jpg', 9197772)]"
+  },
+  {
+    "source": "Copernicus Sentinel-2 OData Catalog",
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?$filter=Collection/Name eq 'SENTINEL-2' and OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((76.855 10.91,77.065 10.91,77.065 11.11,76.855 11.11,76.855 10.91))')&$orderby=ContentDate/Start desc&$top=10",
+    "target_path": "data\\raw\\state_gis\\copernicus_sentinel2_coimbatore_catalog.json",
+    "status": "DOWNLOADED",
+    "licence": "Copernicus Open Access",
+    "bytes_saved": 17334,
+    "retrieved_at": "2026-12-03T12:51:56.533620+00:00",
+    "notes": "Retrieved 10 latest Sentinel-2 L1C/L2A scene metadata records over Coimbatore; full SAFE imagery download requires Copernicus account bearer token."
+  },
+  {
+    "source": "DARPG CPGRAMS Dashboard",
+    "url": "https://pgportal.gov.in/darpgdashboard",
+    "target_path": "data\\raw\\data_gov\\darpg_dashboard_probe.html",
+    "status": "PROBED_HTTP_200",
+    "licence": "Govt of India (DARPG)",
+    "bytes_saved": 132254,
+    "retrieved_at": "2026-12-03T12:52:03.968574+00:00",
+    "notes": "Dashboard HTML probed; interactive PowerBI/SPA charts require browser rendering or internal dashboard endpoints."
+  }
+]

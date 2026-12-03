@@ -1,0 +1,1274 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T12:45:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1039707353,
+  "lat": 11.0140712,
+  "lon": 76.9871866,
+  "tags": {
+    "operator": "TNEB",
+    "operator:wikidata": "Q7670848",
+    "operator:wikipedia": "en:TNEB",
+    "power": "substation"
+  }
+},
+{
+  "type": "node",
+  "id": 1039707357,
+  "lat": 11.0133183,
+  "lon": 76.9856669,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 1039707359,
+  "lat": 11.0140769,
+  "lon": 76.9872358,
+  "tags": {
+    "amenity": "toilets",
+    "fee": "no",
+    "operator": "CBE Corpn",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1039707382,
+  "lat": 11.0134007,
+  "lon": 76.9856235,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 1039716898,
+  "lat": 11.0412940,
+  "lon": 76.9827417,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 1473821585,
+  "lat": 10.9987853,
+  "lon": 76.9762286,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 1474491020,
+  "lat": 10.9942113,
+  "lon": 76.9626778,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 2041505316,
+  "lat": 11.0883142,
+  "lon": 76.9976435,
+  "tags": {
+    "name": "Saravanampatti-Sahara sub station",
+    "operator": "TN generation and distribution corporation",
+    "power": "substation",
+    "voltage": "33000;11000"
+  }
+},
+{
+  "type": "node",
+  "id": 3576273772,
+  "lat": 11.0806351,
+  "lon": 76.9434814,
+  "tags": {
+    "addr:district": "coimbatore",
+    "addr:postcode": "641034",
+    "addr:street": "Railway Station Road",
+    "level": "0",
+    "name": "Kavundampalayam Constituency MLA Office",
+    "name:ta": "கவுண்டம்பாளையம் சட்டமன்ற உறுப்பினர்அலுவலகம்",
+    "office": "government",
+    "office:ta": "நிர்வாகம்",
+    "opening_hours": "Mo-Sa 10:00-16:00",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 3935613630,
+  "lat": 11.0748895,
+  "lon": 77.0037457,
+  "tags": {
+    "government": "register_office",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4264495536,
+  "lat": 11.0809237,
+  "lon": 76.9419147,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Thudiyalur",
+    "addr:city:ta": "துடியலூர்",
+    "addr:district": "coimbatore",
+    "addr:district:ta": "கோயம்புத்தூர்",
+    "addr:postcode": "641034",
+    "addr:state": "tamilnadu",
+    "addr:state:ta": "தமிழ்நாடு",
+    "addr:street": "Idikarai Road",
+    "addr:street:ta": "இடிகரை சாலை",
+    "amenity": "toilets",
+    "amenity:ta": "கழிவறை",
+    "changing_table": "no",
+    "fee": "yes",
+    "name:en": "Corporation Toilet",
+    "name:ta": "மாநகராட்சி கழிப்பிடம்",
+    "opening_hours": "sunrise-sunset",
+    "operator:type": "private",
+    "toilets:disposal": "bucket",
+    "unisex": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4264495547,
+  "lat": 11.0808663,
+  "lon": 76.9419123,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Thudiyalur",
+    "addr:district": "coimbatore",
+    "addr:postcode": "641034",
+    "addr:state": "tamilnadu",
+    "addr:street": "Idikarai Road",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "female": "no",
+    "male": "yes",
+    "name": "Free Toilet",
+    "opening_hours": "sunrise-sunset",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 4275440919,
+  "lat": 11.0833495,
+  "lon": 76.9428376,
+  "tags": {
+    "access": "permissive",
+    "addr:city": "Thudiyalur",
+    "addr:district": "coimbatore",
+    "addr:place:ta": "துடியலூர்",
+    "addr:postcode": "641034",
+    "addr:state": "tamilnadu",
+    "addr:street": "Idikarai Road",
+    "addr:street:ta": "இடிகரை சாலை",
+    "alt_name": "community toilet",
+    "alt_name:ta": "சமுதாய கழிப்பறை",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "female": "no",
+    "male": "yes",
+    "name": "Corporation Toilet",
+    "name:ta": "மாநகராட்சி கழிப்பறை",
+    "opening_hours": "04:00-22:00",
+    "operator": "corporation",
+    "operator:ta": "மாநகராட்சி",
+    "toilets:access": "male",
+    "toilets:disposal": "bucket"
+  }
+},
+{
+  "type": "node",
+  "id": 4329521390,
+  "lat": 11.0063702,
+  "lon": 76.9530855,
+  "tags": {
+    "name": "E-Service Centre",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4522573189,
+  "lat": 11.0129255,
+  "lon": 76.9613941,
+  "tags": {
+    "name:en": "Coimbatore sp office",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4522573489,
+  "lat": 11.0129251,
+  "lon": 76.9614554,
+  "tags": {
+    "name:en": "Sp office",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4603677918,
+  "lat": 11.0817606,
+  "lon": 76.9429566,
+  "tags": {
+    "access": "permissive",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "female": "yes",
+    "male": "no",
+    "name": "Corporation Ladies Toilet",
+    "opening_hours": "sunrise-sunset",
+    "operator:type": "public",
+    "toilets:access": "female",
+    "toilets:disposal": "bucket"
+  }
+},
+{
+  "type": "node",
+  "id": 4652747989,
+  "lat": 11.0537189,
+  "lon": 76.9678805,
+  "tags": {
+    "amenity": "toilets",
+    "fee": "no",
+    "operator": "Free Toilet"
+  }
+},
+{
+  "type": "node",
+  "id": 4688109308,
+  "lat": 11.0828655,
+  "lon": 76.9431031,
+  "tags": {
+    "addr:postcode": "641034",
+    "level": "0",
+    "name": "village administrative office",
+    "name:ta": "கிராம நிர்வாக அலுவலகம்",
+    "office": "government",
+    "office:ta": "அரசு",
+    "opening_hours": "Mo-Sa 10:00-16:00, Sa[2,4] off,Sa[1,3,5] 10:00-13:00,Su off,PH off",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4878934412,
+  "lat": 11.0046288,
+  "lon": 76.9559880,
+  "tags": {
+    "power": "transformer"
+  }
+},
+{
+  "type": "node",
+  "id": 4878934415,
+  "lat": 10.9995062,
+  "lon": 76.9513025,
+  "tags": {
+    "power": "transformer"
+  }
+},
+{
+  "type": "node",
+  "id": 4878934416,
+  "lat": 10.9994179,
+  "lon": 76.9465627,
+  "tags": {
+    "power": "transformer"
+  }
+},
+{
+  "type": "node",
+  "id": 5115363509,
+  "lat": 11.0024747,
+  "lon": 76.9721512,
+  "tags": {
+    "government": "municipal corporation",
+    "name": "Municipal Corporation Central Zone Office",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5115363510,
+  "lat": 11.0088405,
+  "lon": 76.9904465,
+  "tags": {
+    "government": "municipal corporation",
+    "name": "Municipal Corporation Ward Office",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5319192675,
+  "lat": 10.9891484,
+  "lon": 76.9663095,
+  "tags": {
+    "power": "transformer",
+    "source": "bing;DigitalGlobeStandard"
+  }
+},
+{
+  "type": "node",
+  "id": 5319192676,
+  "lat": 10.9891115,
+  "lon": 76.9662157,
+  "tags": {
+    "power": "transformer",
+    "source": "bing;DigitalGlobeStandard"
+  }
+},
+{
+  "type": "node",
+  "id": 5319192677,
+  "lat": 10.9890799,
+  "lon": 76.9661352,
+  "tags": {
+    "power": "transformer",
+    "source": "bing;DigitalGlobeStandard"
+  }
+},
+{
+  "type": "node",
+  "id": 5325325122,
+  "lat": 10.9707822,
+  "lon": 76.9102532,
+  "tags": {
+    "amenity": "waste_disposal"
+  }
+},
+{
+  "type": "node",
+  "id": 5325733922,
+  "lat": 11.0164950,
+  "lon": 76.9700392,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 5970940285,
+  "lat": 11.0828858,
+  "lon": 76.9431916,
+  "tags": {
+    "addr:postcode": "641034",
+    "level": "0",
+    "name": "Revenue inspector",
+    "office": "government",
+    "office:ta": "அரசு",
+    "opening_hours": "Mo-Fr 10:00-16:00; Sa[1,3,5] 10:00-13:00; Sa[2,4] off; Su off; PH off",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6050367585,
+  "lat": 11.0842753,
+  "lon": 76.9439203,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 6367693785,
+  "lat": 11.0238510,
+  "lon": 77.0170660,
+  "tags": {
+    "name:en": "Water Tank",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 6372238364,
+  "lat": 11.0826654,
+  "lon": 76.9446737,
+  "tags": {
+    "amenity": "drinking_water"
+  }
+},
+{
+  "type": "node",
+  "id": 6377240630,
+  "lat": 11.0789668,
+  "lon": 76.9287921,
+  "tags": {
+    "access": "permissive",
+    "amenity": "toilets",
+    "fee": "no",
+    "unisex": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6392116834,
+  "lat": 11.0284560,
+  "lon": 76.9022975,
+  "tags": {
+    "government": "healthcare",
+    "name": "coimbatore corporation west zone office",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 6422275085,
+  "lat": 11.0431986,
+  "lon": 76.8640220,
+  "tags": {
+    "access": "permissive",
+    "amenity": "toilets",
+    "fee": "yes",
+    "lit": "yes",
+    "supervised": "yes",
+    "unisex": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7083534505,
+  "lat": 10.9781910,
+  "lon": 76.9189706,
+  "tags": {
+    "government": "administrative",
+    "name": "Perur Taluk Office",
+    "name:ta": "பேரூர் வட்டாட்சியர் அலுவலகம்",
+    "office": "government",
+    "office:ta": "நிர்வாகம்"
+  }
+},
+{
+  "type": "node",
+  "id": 8156850917,
+  "lat": 11.0244157,
+  "lon": 76.9013107,
+  "tags": {
+    "amenity": "recycling",
+    "name:en": "RKG",
+    "recycling_type": "centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8156850918,
+  "lat": 11.0245239,
+  "lon": 76.9010261,
+  "tags": {
+    "name:en": "Health and Wellness Centre",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 8156869417,
+  "lat": 11.0241646,
+  "lon": 76.9010012,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 9160367010,
+  "lat": 10.9520046,
+  "lon": 76.9530463,
+  "tags": {
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 10542220672,
+  "lat": 11.0211420,
+  "lon": 76.9481870,
+  "tags": {
+    "access": "yes",
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 10574779412,
+  "lat": 11.0195575,
+  "lon": 76.9259952,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 10596416213,
+  "lat": 11.0172065,
+  "lon": 76.9228680,
+  "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "check_date": "2023-01-31"
+  }
+},
+{
+  "type": "node",
+  "id": 10602804320,
+  "lat": 11.0192695,
+  "lon": 76.9260164,
+  "tags": {
+    "highway": "street_lamp",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10602804321,
+  "lat": 11.0190882,
+  "lon": 76.9260234,
+  "tags": {
+    "highway": "street_lamp",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 12118040927,
+  "lat": 11.0014718,
+  "lon": 76.9627319,
+  "tags": {
+    "highway": "street_lamp",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 12241552435,
+  "lat": 11.0195091,
+  "lon": 76.9587974,
+  "tags": {
+    "power": "transformer"
+  }
+},
+{
+  "type": "node",
+  "id": 12327125378,
+  "lat": 10.9146311,
+  "lon": 76.9485582,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 13181117352,
+  "lat": 11.0470709,
+  "lon": 76.9187533,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 13181130330,
+  "lat": 11.0433095,
+  "lon": 76.9168850,
+  "tags": {
+    "highway": "street_lamp"
+  }
+},
+{
+  "type": "node",
+  "id": 13651466030,
+  "lat": 11.0179584,
+  "lon": 76.9526770,
+  "tags": {
+    "addr:city": "Coimbatore",
+    "addr:district": "Coimbatore",
+    "addr:postcode": "641043",
+    "addr:street": "Saibaba Colony",
+    "government": "yes",
+    "name": "District Forest Office - Coimbatore",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13651509842,
+  "lat": 11.0183041,
+  "lon": 76.9532984,
+  "tags": {
+    "name": "Coimbatore Forest Range Office",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13657727422,
+  "lat": 11.0150009,
+  "lon": 76.9407281,
+  "tags": {
+    "addr:city": "coimbatore",
+    "addr:district": "Coimbatore",
+    "addr:postcode": "641003",
+    "addr:street": "Thadagam Road",
+    "name": "Deputy Director of Horticulture",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 13657741853,
+  "lat": 11.0157692,
+  "lon": 76.9399959,
+  "tags": {
+    "name": "Agriculture of Engineering Department",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 14301530046,
+  "lat": 11.0442660,
+  "lon": 76.8622481,
+  "tags": {
+    "amenity": "drinking_water"
+  }
+},
+{
+  "type": "node",
+  "id": 14301530188,
+  "lat": 11.0359824,
+  "lon": 76.8839704,
+  "tags": {
+    "name": "Office of the Assistant Engineer",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 14301530199,
+  "lat": 10.9921984,
+  "lon": 76.9508167,
+  "tags": {
+    "amenity": "toilets",
+    "fee": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14307195548,
+  "lat": 11.0405104,
+  "lon": 77.0378952,
+  "tags": {
+    "name": "Tamil Nadu Department of Industries and Commerce",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 14315904230,
+  "lat": 11.0306081,
+  "lon": 77.0390382,
+  "tags": {
+    "amenity": "toilets",
+    "wheelchair": "designated"
+  }
+},
+{
+  "type": "node",
+  "id": 14315904564,
+  "lat": 11.0306215,
+  "lon": 77.0390258,
+  "tags": {
+    "amenity": "toilets",
+    "female": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14315904573,
+  "lat": 11.0306881,
+  "lon": 77.0389728,
+  "tags": {
+    "amenity": "toilets",
+    "male": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14401025566,
+  "lat": 11.0031228,
+  "lon": 77.0390524,
+  "tags": {
+    "amenity": "toilets",
+    "female": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14401025567,
+  "lat": 11.0030293,
+  "lon": 77.0390437,
+  "tags": {
+    "amenity": "toilets",
+    "male": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 337239191,
+  "center": {
+    "lat": 11.0632028,
+    "lon": 77.0299467
+  },
+  "nodes": [
+    3443422470,
+    3443422469,
+    3443422331,
+    3443422328,
+    3443422470
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337239217,
+  "center": {
+    "lat": 11.0713473,
+    "lon": 76.9872825
+  },
+  "nodes": [
+    3443422365,
+    3443422384,
+    3443424797,
+    3443424801,
+    3443422370,
+    3443422365
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337239229,
+  "center": {
+    "lat": 11.0641547,
+    "lon": 77.0619367
+  },
+  "nodes": [
+    3443422329,
+    3443422338,
+    3443422337,
+    3443422341,
+    3443422340,
+    3443422330,
+    3443422329
+  ],
+  "tags": {
+    "name": "Mylampatti",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 337239244,
+  "center": {
+    "lat": 11.0852174,
+    "lon": 76.9358206
+  },
+  "nodes": [
+    3443425193,
+    3443420621,
+    3443420620,
+    3443420616,
+    3443425200,
+    3443425203,
+    3443425204,
+    3443425205,
+    3443425193
+  ],
+  "tags": {
+    "name": "Thudiyalur",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "230000;110000"
+  }
+},
+{
+  "type": "way",
+  "id": 337248233,
+  "center": {
+    "lat": 11.0180894,
+    "lon": 76.9591306
+  },
+  "nodes": [
+    3443540920,
+    3443542295,
+    3443542301,
+    3443535574,
+    3443535576,
+    3443535575,
+    3443542303,
+    3443542299,
+    3443542298,
+    3443542401,
+    3443540915,
+    3443540914,
+    3443542292,
+    3443540920
+  ],
+  "tags": {
+    "image": "https://share.google/images/1A0h9Ox6QyNmOa0N1",
+    "name": "Coimbatore",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "230000"
+  }
+},
+{
+  "type": "way",
+  "id": 337248244,
+  "center": {
+    "lat": 11.0350534,
+    "lon": 76.9487782
+  },
+  "nodes": [
+    3443542605,
+    3443542604,
+    8658427024,
+    8658427023,
+    3443542609,
+    3443542610,
+    3443542605
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337248245,
+  "center": {
+    "lat": 11.1085372,
+    "lon": 76.9907013
+  },
+  "nodes": [
+    3443542743,
+    3443542744,
+    3443542741,
+    3443542740,
+    3443542743
+  ],
+  "tags": {
+    "name": "Keeranatham",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 337248247,
+  "center": {
+    "lat": 11.0132243,
+    "lon": 77.0277422
+  },
+  "nodes": [
+    3443540913,
+    3443538088,
+    3443538083,
+    3443540911,
+    13697963273,
+    3443540909,
+    3443540913
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337248249,
+  "center": {
+    "lat": 11.0202992,
+    "lon": 76.9937530
+  },
+  "nodes": [
+    3443540842,
+    3443535578,
+    3443535582,
+    3443535592,
+    3443535588,
+    3443535585,
+    3443540844,
+    3443540842
+  ],
+  "tags": {
+    "name": "PNPalayam",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 337856784,
+  "center": {
+    "lat": 10.9688371,
+    "lon": 76.8597099
+  },
+  "nodes": [
+    3449175145,
+    3449175144,
+    3449175155,
+    3449175161,
+    3449175163,
+    3449175164,
+    3449175168,
+    3449175169,
+    3449175165,
+    3449175158,
+    3449175154,
+    3449175152,
+    3449175151,
+    3449175145
+  ],
+  "tags": {
+    "name": "Madhampatti",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 337856846,
+  "center": {
+    "lat": 10.9385848,
+    "lon": 77.0587882
+  },
+  "nodes": [
+    3449174861,
+    3449174843,
+    3449174845,
+    3449174862,
+    3449174861
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337856857,
+  "center": {
+    "lat": 11.0560918,
+    "lon": 76.8879270
+  },
+  "nodes": [
+    3449175915,
+    3449175923,
+    3449175925,
+    3449175917,
+    3449175915
+  ],
+  "tags": {
+    "name": "Somayampalayam",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000;22000;11000"
+  }
+},
+{
+  "type": "way",
+  "id": 337856898,
+  "center": {
+    "lat": 11.0085506,
+    "lon": 76.9269417
+  },
+  "nodes": [
+    3449175508,
+    3449175507,
+    3449175514,
+    3449175518,
+    3449175519,
+    3449175515,
+    3449175508
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337856904,
+  "center": {
+    "lat": 10.9381134,
+    "lon": 76.9980322
+  },
+  "nodes": [
+    3449174852,
+    3449174860,
+    3449174858,
+    3449174848,
+    3449174842,
+    3449174835,
+    3449174832,
+    3449174852
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 337856922,
+  "center": {
+    "lat": 10.9892277,
+    "lon": 76.9663899
+  },
+  "nodes": [
+    3449175401,
+    3449175400,
+    3449175405,
+    3449175407,
+    3449175409,
+    3449175408,
+    3449175406,
+    3449175404,
+    3449175403,
+    3449175401
+  ],
+  "tags": {
+    "barrier": "fence",
+    "name": "Ukkadam",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 456019430,
+  "center": {
+    "lat": 11.0259129,
+    "lon": 76.9529756
+  },
+  "nodes": [
+    4523435069,
+    4523435068,
+    4523435067,
+    4523435066,
+    4523435069
+  ],
+  "tags": {
+    "power": "substation",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 640204673,
+  "center": {
+    "lat": 11.0287636,
+    "lon": 77.0384176
+  },
+  "nodes": [
+    6031254373,
+    6031254374,
+    6031254375,
+    6031254376,
+    6031254377,
+    6031254378,
+    6031254373
+  ],
+  "tags": {
+    "name": "Airport Power House",
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 1236849739,
+  "center": {
+    "lat": 10.9526054,
+    "lon": 76.9554787
+  },
+  "nodes": [
+    11486171903,
+    11486171904,
+    11486171905,
+    11486171906,
+    11486171903
+  ],
+  "tags": {
+    "name": "Kuniyamuthur",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 1268301221,
+  "center": {
+    "lat": 11.0455181,
+    "lon": 76.8849206
+  },
+  "nodes": [
+    11779846781,
+    11779846782,
+    11779846783,
+    11779846784,
+    11779846781
+  ],
+  "tags": {
+    "name": "Anna University Coimbatore",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 1268301897,
+  "center": {
+    "lat": 11.0776845,
+    "lon": 76.8662875
+  },
+  "nodes": [
+    11779842115,
+    11779842116,
+    11779842117,
+    11779842118,
+    11779842115
+  ],
+  "tags": {
+    "name": "Chinnathadagam",
+    "operator": "TANTRANSCO",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 1467379867,
+  "center": {
+    "lat": 11.0208042,
+    "lon": 76.9811448
+  },
+  "nodes": [
+    13458900649,
+    13458900648,
+    13458900647,
+    13458900646,
+    13458900645,
+    13458900644,
+    13458900643,
+    13458900649
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 1467379868,
+  "center": {
+    "lat": 10.9788451,
+    "lon": 76.9354266
+  },
+  "nodes": [
+    13458900654,
+    13458900653,
+    13458900652,
+    13458900651,
+    13458900650,
+    13458900654
+  ],
+  "tags": {
+    "name": "Selvapuram",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "230000"
+  }
+},
+{
+  "type": "way",
+  "id": 1467379869,
+  "center": {
+    "lat": 10.9369920,
+    "lon": 76.9761767
+  },
+  "nodes": [
+    13458900660,
+    13458900659,
+    13458900658,
+    13458900657,
+    13458900656,
+    13458900655,
+    13458900660
+  ],
+  "tags": {
+    "power": "substation"
+  }
+},
+{
+  "type": "way",
+  "id": 1467379870,
+  "center": {
+    "lat": 11.0395823,
+    "lon": 77.0208207
+  },
+  "nodes": [
+    13458900666,
+    13458900665,
+    13458900664,
+    13458900663,
+    13458900662,
+    13458900661,
+    13458900666
+  ],
+  "tags": {
+    "power": "substation"
+  }
+}
+
+  ]
+}
